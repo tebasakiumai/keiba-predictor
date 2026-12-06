@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-10-26T00:04:18+00:00",
+  "generated_at": "2026-12-04T10:08:15+00:00",
   "date_from": "20260920",
-  "date_to": "20261018",
+  "date_to": "20261129",
   "overall": {
-    "n_races": 231,
+    "n_races": 575,
     "model": {
-      "win": 0.31601731601731603,
-      "place": 0.6666666666666666,
-      "overlap": 1.593073593073593,
-      "trio": 0.0735930735930736
+      "win": 0.32521739130434785,
+      "place": 0.6365217391304347,
+      "overlap": 1.5460869565217392,
+      "trio": 0.06260869565217392
     },
     "favorite": {
-      "win": 0.31601731601731603,
-      "place": 0.696969696969697,
-      "overlap": 1.593073593073593,
-      "trio": 0.0735930735930736
+      "win": 0.3182608695652174,
+      "place": 0.6539130434782608,
+      "overlap": 1.5426086956521738,
+      "trio": 0.06608695652173913
     },
     "random": {
-      "win": 0.07849743909713354,
-      "place": 0.23549231729140055
+      "win": 0.07719375097763845,
+      "place": 0.23158125293291534
     },
     "paired": {
       "win": {
-        "only_model": 9,
-        "only_favorite": 9,
-        "p_value": 1.0
+        "only_model": 20,
+        "only_favorite": 16,
+        "p_value": 0.617719317029696
       },
       "place": {
-        "only_model": 3,
-        "only_favorite": 10,
-        "p_value": 0.09228515625
+        "only_model": 16,
+        "only_favorite": 26,
+        "p_value": 0.16414940178310644
       }
     }
   },
@@ -318,6 +318,390 @@
         "place": {
           "only_model": 1,
           "only_favorite": 1,
+          "p_value": 1.0
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261024",
+      "n_races": 34,
+      "model": {
+        "win": 0.3235294117647059,
+        "place": 0.6764705882352942,
+        "overlap": 1.588235294117647,
+        "trio": 0.058823529411764705
+      },
+      "favorite": {
+        "win": 0.2647058823529412,
+        "place": 0.7058823529411765,
+        "overlap": 1.5294117647058822,
+        "trio": 0.058823529411764705
+      },
+      "random": {
+        "win": 0.07994179023590789,
+        "place": 0.2398253707077237
+      },
+      "paired": {
+        "win": {
+          "only_model": 3,
+          "only_favorite": 1,
+          "p_value": 0.625
+        },
+        "place": {
+          "only_model": 2,
+          "only_favorite": 3,
+          "p_value": 1.0
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261025",
+      "n_races": 35,
+      "model": {
+        "win": 0.2,
+        "place": 0.5428571428571428,
+        "overlap": 1.3142857142857143,
+        "trio": 0.05714285714285714
+      },
+      "favorite": {
+        "win": 0.22857142857142856,
+        "place": 0.5428571428571428,
+        "overlap": 1.3142857142857143,
+        "trio": 0.05714285714285714
+      },
+      "random": {
+        "win": 0.08221997423678096,
+        "place": 0.24665992271034284
+      },
+      "paired": {
+        "win": {
+          "only_model": 1,
+          "only_favorite": 2,
+          "p_value": 1.0
+        },
+        "place": {
+          "only_model": 3,
+          "only_favorite": 3,
+          "p_value": 1.0
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261031",
+      "n_races": 23,
+      "model": {
+        "win": 0.5217391304347826,
+        "place": 0.782608695652174,
+        "overlap": 1.5217391304347827,
+        "trio": 0.043478260869565216
+      },
+      "favorite": {
+        "win": 0.391304347826087,
+        "place": 0.6521739130434783,
+        "overlap": 1.565217391304348,
+        "trio": 0.08695652173913043
+      },
+      "random": {
+        "win": 0.08276180341397733,
+        "place": 0.24828541024193196
+      },
+      "paired": {
+        "win": {
+          "only_model": 3,
+          "only_favorite": 0,
+          "p_value": 0.25
+        },
+        "place": {
+          "only_model": 3,
+          "only_favorite": 0,
+          "p_value": 0.25
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261101",
+      "n_races": 22,
+      "model": {
+        "win": 0.4090909090909091,
+        "place": 0.6363636363636364,
+        "overlap": 1.6363636363636365,
+        "trio": 0.0
+      },
+      "favorite": {
+        "win": 0.36363636363636365,
+        "place": 0.5909090909090909,
+        "overlap": 1.5909090909090908,
+        "trio": 0.0
+      },
+      "random": {
+        "win": 0.08017857068659208,
+        "place": 0.24053571205977622
+      },
+      "paired": {
+        "win": {
+          "only_model": 1,
+          "only_favorite": 0,
+          "p_value": 1.0
+        },
+        "place": {
+          "only_model": 1,
+          "only_favorite": 0,
+          "p_value": 1.0
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261107",
+      "n_races": 35,
+      "model": {
+        "win": 0.37142857142857144,
+        "place": 0.6571428571428571,
+        "overlap": 1.4285714285714286,
+        "trio": 0.02857142857142857
+      },
+      "favorite": {
+        "win": 0.42857142857142855,
+        "place": 0.7142857142857143,
+        "overlap": 1.5142857142857142,
+        "trio": 0.08571428571428572
+      },
+      "random": {
+        "win": 0.07449876687271645,
+        "place": 0.22349630061814937
+      },
+      "paired": {
+        "win": {
+          "only_model": 0,
+          "only_favorite": 2,
+          "p_value": 0.5
+        },
+        "place": {
+          "only_model": 0,
+          "only_favorite": 2,
+          "p_value": 0.5
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261108",
+      "n_races": 34,
+      "model": {
+        "win": 0.3235294117647059,
+        "place": 0.5,
+        "overlap": 1.4411764705882353,
+        "trio": 0.11764705882352941
+      },
+      "favorite": {
+        "win": 0.3235294117647059,
+        "place": 0.5294117647058824,
+        "overlap": 1.411764705882353,
+        "trio": 0.08823529411764706
+      },
+      "random": {
+        "win": 0.07536246433305255,
+        "place": 0.2260873929991577
+      },
+      "paired": {
+        "win": {
+          "only_model": 1,
+          "only_favorite": 1,
+          "p_value": 1.0
+        },
+        "place": {
+          "only_model": 0,
+          "only_favorite": 1,
+          "p_value": 1.0
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261114",
+      "n_races": 35,
+      "model": {
+        "win": 0.2571428571428571,
+        "place": 0.4,
+        "overlap": 1.3714285714285714,
+        "trio": 0.05714285714285714
+      },
+      "favorite": {
+        "win": 0.22857142857142856,
+        "place": 0.42857142857142855,
+        "overlap": 1.3428571428571427,
+        "trio": 0.05714285714285714
+      },
+      "random": {
+        "win": 0.0716603867654288,
+        "place": 0.21498116029628636
+      },
+      "paired": {
+        "win": {
+          "only_model": 1,
+          "only_favorite": 0,
+          "p_value": 1.0
+        },
+        "place": {
+          "only_model": 0,
+          "only_favorite": 1,
+          "p_value": 1.0
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261115",
+      "n_races": 34,
+      "model": {
+        "win": 0.3235294117647059,
+        "place": 0.5,
+        "overlap": 1.588235294117647,
+        "trio": 0.058823529411764705
+      },
+      "favorite": {
+        "win": 0.35294117647058826,
+        "place": 0.5882352941176471,
+        "overlap": 1.588235294117647,
+        "trio": 0.058823529411764705
+      },
+      "random": {
+        "win": 0.07431519845014654,
+        "place": 0.22294559535043962
+      },
+      "paired": {
+        "win": {
+          "only_model": 0,
+          "only_favorite": 1,
+          "p_value": 1.0
+        },
+        "place": {
+          "only_model": 0,
+          "only_favorite": 3,
+          "p_value": 0.25
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261121",
+      "n_races": 22,
+      "model": {
+        "win": 0.5,
+        "place": 0.7727272727272727,
+        "overlap": 1.4545454545454546,
+        "trio": 0.045454545454545456
+      },
+      "favorite": {
+        "win": 0.45454545454545453,
+        "place": 0.7272727272727273,
+        "overlap": 1.4545454545454546,
+        "trio": 0.045454545454545456
+      },
+      "random": {
+        "win": 0.07207237207237206,
+        "place": 0.21621711621711626
+      },
+      "paired": {
+        "win": {
+          "only_model": 1,
+          "only_favorite": 0,
+          "p_value": 1.0
+        },
+        "place": {
+          "only_model": 1,
+          "only_favorite": 0,
+          "p_value": 1.0
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261122",
+      "n_races": 24,
+      "model": {
+        "win": 0.20833333333333334,
+        "place": 0.75,
+        "overlap": 1.75,
+        "trio": 0.08333333333333333
+      },
+      "favorite": {
+        "win": 0.20833333333333334,
+        "place": 0.75,
+        "overlap": 1.7916666666666667,
+        "trio": 0.08333333333333333
+      },
+      "random": {
+        "win": 0.07500063593813594,
+        "place": 0.2250019078144078
+      },
+      "paired": {
+        "win": {
+          "only_model": 0,
+          "only_favorite": 0,
+          "p_value": 1.0
+        },
+        "place": {
+          "only_model": 1,
+          "only_favorite": 1,
+          "p_value": 1.0
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261128",
+      "n_races": 23,
+      "model": {
+        "win": 0.30434782608695654,
+        "place": 0.6086956521739131,
+        "overlap": 1.608695652173913,
+        "trio": 0.043478260869565216
+      },
+      "favorite": {
+        "win": 0.30434782608695654,
+        "place": 0.6521739130434783,
+        "overlap": 1.565217391304348,
+        "trio": 0.043478260869565216
+      },
+      "random": {
+        "win": 0.07256354756354756,
+        "place": 0.2176906426906427
+      },
+      "paired": {
+        "win": {
+          "only_model": 0,
+          "only_favorite": 0,
+          "p_value": 1.0
+        },
+        "place": {
+          "only_model": 1,
+          "only_favorite": 2,
+          "p_value": 1.0
+        }
+      }
+    },
+    {
+      "kaisai_date": "20261129",
+      "n_races": 23,
+      "model": {
+        "win": 0.34782608695652173,
+        "place": 0.782608695652174,
+        "overlap": 1.6521739130434783,
+        "trio": 0.043478260869565216
+      },
+      "favorite": {
+        "win": 0.34782608695652173,
+        "place": 0.7391304347826086,
+        "overlap": 1.608695652173913,
+        "trio": 0.043478260869565216
+      },
+      "random": {
+        "win": 0.07526732290159399,
+        "place": 0.22580196870478203
+      },
+      "paired": {
+        "win": {
+          "only_model": 0,
+          "only_favorite": 0,
+          "p_value": 1.0
+        },
+        "place": {
+          "only_model": 1,
+          "only_favorite": 0,
           "p_value": 1.0
         }
       }
