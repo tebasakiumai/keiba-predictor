@@ -1,1808 +1,157 @@
 {
-  "kaisai_date": "20261129",
-  "generated_at": "2026-11-28T19:31:01",
+  "kaisai_date": "20261213",
+  "generated_at": "2026-12-12T04:14:22",
   "races": [
     {
-      "race_id": "202605050801",
+      "race_id": "202606050401",
       "race_name": "２歳未勝利",
-      "venue": "東京",
+      "venue": "中山",
       "race_num": 1,
-      "post_time": "09:30",
+      "post_time": "09:50",
       "race_class": "未勝利",
       "course_type": "ダート",
-      "distance_m": 1600,
-      "direction": "左",
+      "distance_m": 1200,
+      "direction": "右",
       "track_condition": null,
       "weather": null,
       "predictions": [
         {
           "rank": 1,
-          "umaban": 8,
-          "horse_name": "ダノンアイコニック",
-          "predicted_score": 0.6787523960125854,
-          "odds": 1.8,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
           "umaban": 5,
-          "horse_name": "シュートザワークス",
-          "predicted_score": 0.2491181033208178,
-          "odds": 4.8,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 2,
-          "horse_name": "フェスティヴガッツ",
-          "predicted_score": 0.13309550957110441,
-          "odds": 5.6,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 11,
-          "horse_name": "ゴーストミステリー",
-          "predicted_score": -0.13869377839543803,
-          "odds": 11.8,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 15,
-          "horse_name": "コペルニクス",
-          "predicted_score": -0.28549142971757513,
-          "odds": 19.0,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 10,
-          "horse_name": "ディーヴァレギオン",
-          "predicted_score": -0.3280075968821638,
-          "odds": 21.0,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 13,
-          "horse_name": "アイデアルカット",
-          "predicted_score": -0.36623200033462516,
-          "odds": 27.1,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 3,
-          "horse_name": "ヤマニンスペッキオ",
-          "predicted_score": -0.533550535697992,
-          "odds": 43.7,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 12,
-          "horse_name": "セイウンウェルス",
-          "predicted_score": -0.5944862601427693,
-          "odds": 49.0,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 14,
-          "horse_name": "デスタンドレ",
-          "predicted_score": -0.6186307043281037,
-          "odds": 67.5,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 16,
-          "horse_name": "アイファーエリース",
-          "predicted_score": -0.6984247876214441,
-          "odds": 76.0,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 4,
-          "horse_name": "グラスリズム",
-          "predicted_score": -0.6984247876214441,
-          "odds": 115.7,
-          "popularity": 13
-        },
-        {
-          "rank": 13,
-          "umaban": 1,
-          "horse_name": "ロジグローリー",
-          "predicted_score": -0.7002704513893521,
-          "odds": 76.4,
-          "popularity": 12
-        },
-        {
-          "rank": 14,
-          "umaban": 6,
-          "horse_name": "アイアンマン",
-          "predicted_score": -0.8194195345105473,
-          "odds": 139.8,
-          "popularity": 15
-        },
-        {
-          "rank": 15,
-          "umaban": 9,
-          "horse_name": "フクノブロッサム",
-          "predicted_score": -0.8194195345105473,
-          "odds": 131.3,
-          "popularity": 14
-        },
-        {
-          "rank": 16,
-          "umaban": 7,
-          "horse_name": "イチザサンダー",
-          "predicted_score": -0.8431091685217758,
-          "odds": 269.7,
-          "popularity": 16
-        }
-      ]
-    },
-    {
-      "race_id": "202605050802",
-      "race_name": "２歳未勝利",
-      "venue": "東京",
-      "race_num": 2,
-      "post_time": "09:55",
-      "race_class": "未勝利",
-      "course_type": "芝",
-      "distance_m": 1600,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 8,
-          "horse_name": "シネファイル",
-          "predicted_score": 0.27778183248046956,
-          "odds": 3.1,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 6,
-          "horse_name": "アルモワール",
-          "predicted_score": 0.2672204531204982,
-          "odds": 3.8,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 1,
-          "horse_name": "ブラスオルケスター",
-          "predicted_score": 0.1788791771818028,
-          "odds": 4.1,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 13,
-          "horse_name": "コスモトップ",
-          "predicted_score": -0.07075413983247818,
-          "odds": 9.9,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 2,
-          "horse_name": "マルターズゴラッソ",
-          "predicted_score": -0.12654813494501063,
-          "odds": 12.1,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 3,
-          "horse_name": "ラフエルガ",
-          "predicted_score": -0.1609169398971426,
-          "odds": 14.4,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 14,
-          "horse_name": "クリガーレ",
-          "predicted_score": -0.24279432672799317,
-          "odds": 17.1,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 7,
-          "horse_name": "コスモシグナス",
-          "predicted_score": -0.4274318308735483,
-          "odds": 32.5,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 4,
-          "horse_name": "ペイヴザウェイ",
-          "predicted_score": -0.540531105269172,
-          "odds": 43.3,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 12,
-          "horse_name": "パウンドザロック",
-          "predicted_score": -0.540531105269172,
-          "odds": 43.5,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 11,
-          "horse_name": "リリーリリー",
-          "predicted_score": -0.5944862601427693,
-          "odds": 50.2,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 5,
-          "horse_name": "ジーティーストーム",
-          "predicted_score": -0.6984247876214441,
-          "odds": 106.2,
-          "popularity": 12
-        },
-        {
-          "rank": 13,
-          "umaban": 10,
-          "horse_name": "クレイン",
-          "predicted_score": -0.7002704513893521,
-          "odds": 118.9,
-          "popularity": 13
-        },
-        {
-          "rank": 14,
-          "umaban": 9,
-          "horse_name": "ベニウタゲ",
-          "predicted_score": -0.8363682759516758,
-          "odds": 205.1,
-          "popularity": 14
-        },
-        {
-          "rank": 15,
-          "umaban": 15,
-          "horse_name": "チリチョウズ",
-          "predicted_score": -0.8380263924820178,
-          "odds": 220.3,
-          "popularity": 15
-        }
-      ]
-    },
-    {
-      "race_id": "202605050803",
-      "race_name": "２歳未勝利",
-      "venue": "東京",
-      "race_num": 3,
-      "post_time": "10:25",
-      "race_class": "未勝利",
-      "course_type": "ダート",
-      "distance_m": 1400,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 8,
-          "horse_name": "コナパームス",
-          "predicted_score": 0.6875247190294436,
-          "odds": 1.7,
+          "horse_name": "レグルステソーロ",
+          "predicted_score": 0.572963402017161,
+          "odds": 2.6,
           "popularity": 1
         },
         {
           "rank": 2,
           "umaban": 13,
-          "horse_name": "インディジャズ",
-          "predicted_score": 0.07792452831200662,
-          "odds": 7.9,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 4,
-          "horse_name": "ネバースリープ",
-          "predicted_score": 0.004879031519132151,
-          "odds": 8.1,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 3,
-          "horse_name": "ナムラアラバイ",
-          "predicted_score": -0.08799944159627299,
-          "odds": 9.5,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 5,
-          "horse_name": "ディスペアーホープ",
-          "predicted_score": -0.11883866452682171,
-          "odds": 12.0,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 12,
-          "horse_name": "エコロガルディア",
-          "predicted_score": -0.13193467063001532,
-          "odds": 12.5,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 9,
-          "horse_name": "セイリュウ",
-          "predicted_score": -0.1812791644087251,
-          "odds": 15.6,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 7,
           "horse_name": "ドッグズノーズ",
-          "predicted_score": -0.540531105269172,
-          "odds": 42.8,
+          "predicted_score": 0.03974662955450824,
+          "odds": 8.4,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 10,
+          "horse_name": "オペラリリカ",
+          "predicted_score": -0.039040802618470094,
+          "odds": 9.0,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 7,
+          "horse_name": "コックニー",
+          "predicted_score": -0.07877478670104539,
+          "odds": 11.3,
+          "popularity": 5
+        },
+        {
+          "rank": 5,
+          "umaban": 9,
+          "horse_name": "サザンマキシム",
+          "predicted_score": -0.08120133823828166,
+          "odds": 9.4,
+          "popularity": 4
+        },
+        {
+          "rank": 6,
+          "umaban": 8,
+          "horse_name": "ショウナンワンパク",
+          "predicted_score": -0.12340909354903579,
+          "odds": 12.1,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 11,
+          "horse_name": "サラサハヤブサ",
+          "predicted_score": -0.15782566628343403,
+          "odds": 12.9,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 14,
+          "horse_name": "アルビオンライズ",
+          "predicted_score": -0.16151419448943624,
+          "odds": 14.1,
           "popularity": 8
         },
         {
           "rank": 9,
-          "umaban": 6,
-          "horse_name": "トラストユウゼン",
-          "predicted_score": -0.5944862601427693,
-          "odds": 50.4,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
           "umaban": 1,
           "horse_name": "カヤドーシュバルツ",
-          "predicted_score": -0.6186307043281037,
-          "odds": 54.1,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 11,
-          "horse_name": "クラウンサンダー",
-          "predicted_score": -0.7002704513893521,
-          "odds": 91.7,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 2,
-          "horse_name": "イデアモッコス",
-          "predicted_score": -0.8194195345105473,
-          "odds": 148.1,
-          "popularity": 13
-        },
-        {
-          "rank": 13,
-          "umaban": 10,
-          "horse_name": "ソポティット",
-          "predicted_score": -0.8194195345105473,
-          "odds": 135.1,
-          "popularity": 12
-        }
-      ]
-    },
-    {
-      "race_id": "202605050804",
-      "race_name": "２歳未勝利",
-      "venue": "東京",
-      "race_num": 4,
-      "post_time": "10:55",
-      "race_class": "未勝利",
-      "course_type": "芝",
-      "distance_m": 1400,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 9,
-          "horse_name": "インワンズブラッド",
-          "predicted_score": 0.28373316679790106,
-          "odds": 4.0,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 7,
-          "horse_name": "フェロックス",
-          "predicted_score": 0.07517534054649043,
-          "odds": 7.4,
-          "popularity": 3
-        },
-        {
-          "rank": 3,
-          "umaban": 6,
-          "horse_name": "ダンシングアワー",
-          "predicted_score": 0.07096149543272272,
-          "odds": 6.4,
-          "popularity": 2
-        },
-        {
-          "rank": 4,
-          "umaban": 14,
-          "horse_name": "ヴァルフォース",
-          "predicted_score": 0.035498414534105766,
-          "odds": 8.5,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 3,
-          "horse_name": "ユリア",
-          "predicted_score": -0.020864181267907993,
-          "odds": 9.0,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 12,
-          "horse_name": "バクソウシャチョウ",
-          "predicted_score": -0.05636024088504596,
-          "odds": 11.2,
-          "popularity": 7
-        },
-        {
-          "rank": 7,
-          "umaban": 2,
-          "horse_name": "ダブルスプリング",
-          "predicted_score": -0.07409160696966897,
-          "odds": 9.9,
-          "popularity": 6
-        },
-        {
-          "rank": 8,
-          "umaban": 13,
-          "horse_name": "ノルトハウゼン",
-          "predicted_score": -0.23457120603966128,
-          "odds": 17.0,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 1,
-          "horse_name": "ビップラージャ",
-          "predicted_score": -0.3232625365351555,
-          "odds": 21.0,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 8,
-          "horse_name": "シエルフルール",
-          "predicted_score": -0.3280075968821638,
-          "odds": 21.0,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 11,
-          "horse_name": "エーアイクワイ",
-          "predicted_score": -0.368284135604178,
-          "odds": 28.0,
-          "popularity": 13
-        },
-        {
-          "rank": 12,
-          "umaban": 16,
-          "horse_name": "スウィートルミナス",
-          "predicted_score": -0.37726432347219274,
-          "odds": 25.1,
-          "popularity": 12
-        },
-        {
-          "rank": 13,
-          "umaban": 18,
-          "horse_name": "ピニドローマ",
-          "predicted_score": -0.3793164587417456,
-          "odds": 25.0,
-          "popularity": 11
-        },
-        {
-          "rank": 14,
-          "umaban": 4,
-          "horse_name": "ピリナカピリナ",
-          "predicted_score": -0.8194195345105473,
-          "odds": 160.2,
-          "popularity": 15
-        },
-        {
-          "rank": 15,
-          "umaban": 10,
-          "horse_name": "トーセンシントラ",
-          "predicted_score": -0.8194195345105473,
-          "odds": 150.3,
-          "popularity": 14
-        },
-        {
-          "rank": 16,
-          "umaban": 15,
-          "horse_name": "トムキャット",
-          "predicted_score": -0.8363682759516758,
-          "odds": 173.6,
-          "popularity": 16
-        },
-        {
-          "rank": 17,
-          "umaban": 5,
-          "horse_name": "キタノレイナ",
-          "predicted_score": -0.8515180434057198,
-          "odds": 291.6,
-          "popularity": 17
-        },
-        {
-          "rank": 18,
-          "umaban": 17,
-          "horse_name": "レミニシング",
-          "predicted_score": -0.8515180434057198,
-          "odds": 317.0,
-          "popularity": 18
-        }
-      ]
-    },
-    {
-      "race_id": "202605050805",
-      "race_name": "２歳新馬",
-      "venue": "東京",
-      "race_num": 5,
-      "post_time": "11:25",
-      "race_class": "新馬",
-      "course_type": "ダート",
-      "distance_m": 1600,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 8,
-          "horse_name": "クラウドレススカイ",
-          "predicted_score": 0.2639658230486149,
-          "odds": 3.7,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 9,
-          "horse_name": "オプレンシア",
-          "predicted_score": 0.22765673562556546,
-          "odds": 4.5,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 5,
-          "horse_name": "タイセイルーセント",
-          "predicted_score": 0.0416596669693234,
-          "odds": 5.8,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 4,
-          "horse_name": "ニシノサキガケ",
-          "predicted_score": 0.005792808982220199,
-          "odds": 7.3,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 11,
-          "horse_name": "ジョンディミーレ",
-          "predicted_score": -0.04979129723749099,
-          "odds": 8.4,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 1,
-          "horse_name": "エフカイビーチ",
-          "predicted_score": -0.1100124072915361,
-          "odds": 10.7,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 3,
-          "horse_name": "バウンシースキップ",
-          "predicted_score": -0.19631289683334865,
-          "odds": 15.2,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 7,
-          "horse_name": "ウィアレギア",
-          "predicted_score": -0.22385688414014135,
-          "odds": 16.4,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 10,
-          "horse_name": "ミスターケイ",
           "predicted_score": -0.2999910826930648,
-          "odds": 20.0,
+          "odds": 20.3,
           "popularity": 9
         },
         {
           "rank": 10,
-          "umaban": 2,
-          "horse_name": "キタノヴォイス",
-          "predicted_score": -0.33005973215171663,
-          "odds": 20.8,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 6,
-          "horse_name": "ダーラヘスト",
-          "predicted_score": -0.5944862601427693,
-          "odds": 49.3,
-          "popularity": 11
-        }
-      ]
-    },
-    {
-      "race_id": "202605050806",
-      "race_name": "２歳新馬",
-      "venue": "東京",
-      "race_num": 6,
-      "post_time": "12:15",
-      "race_class": "新馬",
-      "course_type": "芝",
-      "distance_m": 1600,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 3,
-          "horse_name": "レジューノワール",
-          "predicted_score": 0.729444568926858,
-          "odds": 1.5,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 6,
-          "horse_name": "マーズウェーブ",
-          "predicted_score": 0.24400088815244156,
-          "odds": 5.4,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 4,
-          "horse_name": "ガガインフェルノ",
-          "predicted_score": 0.01469660572281797,
-          "odds": 7.0,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 5,
-          "horse_name": "リアライズプリマ",
-          "predicted_score": -0.1432642074176521,
-          "odds": 12.3,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 1,
-          "horse_name": "ローズエクエス",
-          "predicted_score": -0.1927569140224413,
-          "odds": 15.8,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 2,
-          "horse_name": "ノードラマラマ",
-          "predicted_score": -0.38206190079191926,
-          "odds": 25.1,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 11,
-          "horse_name": "クドゥラカーミナ",
-          "predicted_score": -0.5113881220591745,
-          "odds": 38.1,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 9,
-          "horse_name": "ラスリーズプレミア",
-          "predicted_score": -0.540531105269172,
-          "odds": 42.8,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 7,
-          "horse_name": "ヴェントディーオ",
-          "predicted_score": -0.5944862601427693,
-          "odds": 48.6,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 8,
-          "horse_name": "サーモダイナミクス",
-          "predicted_score": -0.6186307043281037,
-          "odds": 54.9,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 10,
-          "horse_name": "ファインブレイヴ",
-          "predicted_score": -0.6186307043281037,
-          "odds": 59.2,
-          "popularity": 11
-        }
-      ]
-    },
-    {
-      "race_id": "202605050807",
-      "race_name": "３歳以上１勝クラス",
-      "venue": "東京",
-      "race_num": 7,
-      "post_time": "12:45",
-      "race_class": "1勝クラス",
-      "course_type": "ダート",
-      "distance_m": 1400,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 10,
-          "horse_name": "タイセイフレッサ",
-          "predicted_score": 0.36786816615407436,
-          "odds": 2.9,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 2,
-          "horse_name": "オテンバプリンセス",
-          "predicted_score": 0.21935338654177572,
-          "odds": 3.4,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 11,
-          "horse_name": "マーガレットクレア",
-          "predicted_score": 0.15200535772777646,
-          "odds": 4.8,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 9,
-          "horse_name": "ルージュナリッシュ",
-          "predicted_score": -0.18140273174823662,
-          "odds": 14.6,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 15,
-          "horse_name": "レヴェランジェ",
-          "predicted_score": -0.19406139630307642,
-          "odds": 15.3,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 1,
-          "horse_name": "ザローズハーツ",
-          "predicted_score": -0.2783137144264592,
-          "odds": 18.4,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 5,
-          "horse_name": "ヤスヒロゴーエン",
-          "predicted_score": -0.2999910826930648,
-          "odds": 19.3,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 6,
-          "horse_name": "オーシャンステラ",
-          "predicted_score": -0.3743277911573821,
-          "odds": 28.5,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
           "umaban": 12,
-          "horse_name": "ゴールドドレッサ",
-          "predicted_score": -0.4241336173705179,
-          "odds": 33.5,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 3,
-          "horse_name": "ヒサエノオモカゲ",
-          "predicted_score": -0.4526549877039258,
-          "odds": 35.0,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 8,
-          "horse_name": "エスシーレイジュ",
-          "predicted_score": -0.6186307043281037,
-          "odds": 54.0,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 13,
-          "horse_name": "アリアス",
-          "predicted_score": -0.6186307043281037,
-          "odds": 56.2,
-          "popularity": 12
-        },
-        {
-          "rank": 13,
-          "umaban": 16,
-          "horse_name": "プレザントトーン",
-          "predicted_score": -0.6984247876214441,
-          "odds": 92.3,
-          "popularity": 15
-        },
-        {
-          "rank": 14,
-          "umaban": 7,
-          "horse_name": "フローレスカラーズ",
-          "predicted_score": -0.7002704513893521,
-          "odds": 80.8,
-          "popularity": 13
-        },
-        {
-          "rank": 15,
-          "umaban": 14,
-          "horse_name": "アシャカルッカ",
-          "predicted_score": -0.7002704513893521,
-          "odds": 87.1,
-          "popularity": 14
-        },
-        {
-          "rank": 16,
-          "umaban": 4,
-          "horse_name": "ペルヴォルム",
-          "predicted_score": -0.8380263924820178,
-          "odds": 252.5,
-          "popularity": 16
-        }
-      ]
-    },
-    {
-      "race_id": "202605050808",
-      "race_name": "オリエンタル賞(2勝クラス)",
-      "venue": "東京",
-      "race_num": 8,
-      "post_time": "13:15",
-      "race_class": null,
-      "course_type": "芝",
-      "distance_m": 2000,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 11,
-          "horse_name": "ラヴェニュー",
-          "predicted_score": 0.5175051018134271,
-          "odds": 2.9,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 3,
-          "horse_name": "アローメタル",
-          "predicted_score": 0.2644008554021626,
-          "odds": 3.2,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 1,
-          "horse_name": "アナザーフェイス",
-          "predicted_score": 0.03698865229595486,
-          "odds": 6.9,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 9,
-          "horse_name": "サラコスティ",
-          "predicted_score": 0.008258642849727514,
-          "odds": 8.3,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 10,
-          "horse_name": "コンフォルツァ",
-          "predicted_score": -0.019141818733072295,
-          "odds": 9.0,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 7,
-          "horse_name": "ブラックハヤテ",
-          "predicted_score": -0.33005973215171663,
-          "odds": 21.8,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 12,
-          "horse_name": "アッカン",
-          "predicted_score": -0.368284135604178,
-          "odds": 28.9,
-          "popularity": 10
-        },
-        {
-          "rank": 8,
-          "umaban": 4,
-          "horse_name": "コスモアチーブ",
-          "predicted_score": -0.3728378420066076,
-          "odds": 27.5,
-          "popularity": 9
-        },
-        {
-          "rank": 9,
-          "umaban": 6,
-          "horse_name": "ウインドラート",
-          "predicted_score": -0.3730291959511863,
-          "odds": 27.1,
-          "popularity": 8
-        },
-        {
-          "rank": 10,
-          "umaban": 5,
-          "horse_name": "マテンロウギフト",
-          "predicted_score": -0.37801014722553183,
-          "odds": 23.8,
-          "popularity": 7
-        },
-        {
-          "rank": 11,
-          "umaban": 8,
-          "horse_name": "ストレートブラック",
-          "predicted_score": -0.5944862601427693,
-          "odds": 46.8,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 2,
-          "horse_name": "カフェアローロ",
-          "predicted_score": -0.6984247876214441,
-          "odds": 119.2,
-          "popularity": 12
-        },
-        {
-          "rank": 13,
-          "umaban": 13,
-          "horse_name": "ビッグデイメイク",
-          "predicted_score": -0.8194195345105473,
-          "odds": 161.2,
-          "popularity": 13
-        }
-      ]
-    },
-    {
-      "race_id": "202605050809",
-      "race_name": "カトレアＳ(OP)",
-      "venue": "東京",
-      "race_num": 9,
-      "post_time": "13:50",
-      "race_class": "オープン",
-      "course_type": "ダート",
-      "distance_m": 1600,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 8,
-          "horse_name": "ウィンターブリーズ",
-          "predicted_score": 0.6875247190294436,
-          "odds": 1.7,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 6,
-          "horse_name": "サトノヘラクレス",
-          "predicted_score": 0.01469660572281797,
-          "odds": 6.5,
-          "popularity": 3
-        },
-        {
-          "rank": 3,
-          "umaban": 2,
-          "horse_name": "ノシェリー",
-          "predicted_score": 0.005478046720449583,
-          "odds": 6.5,
-          "popularity": 2
-        },
-        {
-          "rank": 4,
-          "umaban": 3,
-          "horse_name": "ロードアマデウス",
-          "predicted_score": -0.1867296656924852,
-          "odds": 14.5,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 15,
-          "horse_name": "ヴェルヴィエ",
-          "predicted_score": -0.368284135604178,
-          "odds": 30.1,
-          "popularity": 8
-        },
-        {
-          "rank": 6,
-          "umaban": 11,
-          "horse_name": "サイモンレコルト",
-          "predicted_score": -0.368284135604178,
-          "odds": 25.8,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 5,
-          "horse_name": "ミカミッチー",
-          "predicted_score": -0.3750813312207391,
-          "odds": 25.5,
-          "popularity": 5
-        },
-        {
-          "rank": 8,
-          "umaban": 7,
-          "horse_name": "ニシノマサムネ",
-          "predicted_score": -0.37558328405678126,
-          "odds": 29.0,
-          "popularity": 7
-        },
-        {
-          "rank": 9,
-          "umaban": 9,
-          "horse_name": "レッドレヴェリー",
-          "predicted_score": -0.44418446898197117,
-          "odds": 35.4,
-          "popularity": 10
-        },
-        {
-          "rank": 10,
-          "umaban": 14,
-          "horse_name": "アンドレバローズ",
-          "predicted_score": -0.4455983046487292,
-          "odds": 35.0,
-          "popularity": 9
-        },
-        {
-          "rank": 11,
-          "umaban": 10,
-          "horse_name": "パルパル",
-          "predicted_score": -0.472950931204159,
-          "odds": 36.1,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 13,
-          "horse_name": "エコロヴォルグ",
-          "predicted_score": -0.5044075524879944,
-          "odds": 39.9,
-          "popularity": 12
-        },
-        {
-          "rank": 13,
-          "umaban": 4,
-          "horse_name": "アメリカンフレンズ",
-          "predicted_score": -0.5944862601427693,
-          "odds": 52.2,
-          "popularity": 13
-        },
-        {
-          "rank": 14,
-          "umaban": 1,
-          "horse_name": "アルティシモ",
-          "predicted_score": -0.6186307043281037,
-          "odds": 55.9,
-          "popularity": 14
-        },
-        {
-          "rank": 15,
-          "umaban": 16,
-          "horse_name": "トスカ",
-          "predicted_score": -0.6984247876214441,
-          "odds": 95.7,
-          "popularity": 15
-        },
-        {
-          "rank": 16,
-          "umaban": 12,
-          "horse_name": "グラスラリー",
-          "predicted_score": -0.8380263924820178,
-          "odds": 210.9,
-          "popularity": 16
-        }
-      ]
-    },
-    {
-      "race_id": "202605050810",
-      "race_name": "アプローズ賞(2勝クラス)",
-      "venue": "東京",
-      "race_num": 10,
-      "post_time": "14:25",
-      "race_class": null,
-      "course_type": "ダート",
-      "distance_m": 1400,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 4,
-          "horse_name": "アルカディアカフェ",
-          "predicted_score": 0.6787523960125854,
-          "odds": 1.8,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 5,
-          "horse_name": "ベルブリエ",
-          "predicted_score": 0.05013663857077149,
-          "odds": 6.9,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 8,
-          "horse_name": "ジェイエルキャリア",
-          "predicted_score": -0.17484013580912477,
-          "odds": 13.6,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 14,
-          "horse_name": "ヴリトラハン",
-          "predicted_score": -0.23746954622440394,
-          "odds": 16.7,
-          "popularity": 5
-        },
-        {
-          "rank": 5,
-          "umaban": 10,
-          "horse_name": "ベアアッコチャン",
-          "predicted_score": -0.24279432672799317,
-          "odds": 16.7,
-          "popularity": 4
-        },
-        {
-          "rank": 6,
-          "umaban": 3,
-          "horse_name": "キーンセンス",
-          "predicted_score": -0.28549142971757513,
-          "odds": 19.8,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 15,
-          "horse_name": "ゴーゴーパンチ",
-          "predicted_score": -0.3232625365351555,
-          "odds": 21.0,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 1,
-          "horse_name": "レッドアレグロ",
-          "predicted_score": -0.33005973215171663,
-          "odds": 21.3,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 2,
-          "horse_name": "ダイシンリンク",
-          "predicted_score": -0.3728378420066076,
-          "odds": 27.4,
-          "popularity": 10
-        },
-        {
-          "rank": 10,
-          "umaban": 13,
-          "horse_name": "エムティエスターテ",
-          "predicted_score": -0.3732125699058053,
-          "odds": 26.4,
-          "popularity": 9
-        },
-        {
-          "rank": 11,
-          "umaban": 16,
-          "horse_name": "アバレリュウ",
-          "predicted_score": -0.4241336173705179,
-          "odds": 31.5,
-          "popularity": 12
-        },
-        {
-          "rank": 12,
-          "umaban": 9,
-          "horse_name": "イサギ",
-          "predicted_score": -0.44120959606128957,
-          "odds": 31.2,
-          "popularity": 11
-        },
-        {
-          "rank": 13,
-          "umaban": 7,
-          "horse_name": "モズタチアガレ",
-          "predicted_score": -0.44246508896068865,
-          "odds": 33.2,
-          "popularity": 13
-        },
-        {
-          "rank": 14,
-          "umaban": 11,
-          "horse_name": "エコロボルト",
-          "predicted_score": -0.5605706796979564,
-          "odds": 45.9,
-          "popularity": 14
-        },
-        {
-          "rank": 15,
-          "umaban": 6,
-          "horse_name": "オコタンペ",
-          "predicted_score": -0.664855280033905,
-          "odds": 68.6,
-          "popularity": 15
-        },
-        {
-          "rank": 16,
-          "umaban": 12,
-          "horse_name": "ホウオウゴールド",
-          "predicted_score": -0.6984247876214441,
-          "odds": 84.8,
-          "popularity": 16
-        }
-      ]
-    },
-    {
-      "race_id": "202605050811",
-      "race_name": "ウェルカムＳ(3勝クラス)",
-      "venue": "東京",
-      "race_num": 11,
-      "post_time": "15:00",
-      "race_class": null,
-      "course_type": "芝",
-      "distance_m": 2000,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 6,
-          "horse_name": "ゴーラッキー",
-          "predicted_score": 0.34718356310772364,
-          "odds": 2.7,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 9,
-          "horse_name": "カニキュル",
-          "predicted_score": 0.23354640571855723,
-          "odds": 5.3,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 1,
-          "horse_name": "ローベルクランツ",
-          "predicted_score": 0.06264568577989978,
-          "odds": 7.2,
-          "popularity": 4
-        },
-        {
-          "rank": 4,
-          "umaban": 13,
-          "horse_name": "アスクコモンタレヴ",
-          "predicted_score": 0.04150446090699838,
-          "odds": 5.8,
-          "popularity": 3
-        },
-        {
-          "rank": 5,
-          "umaban": 5,
-          "horse_name": "オストラヴァ",
-          "predicted_score": -0.08677512354422458,
-          "odds": 10.2,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 10,
-          "horse_name": "ユキワリザクラ",
-          "predicted_score": -0.1266666081376301,
-          "odds": 11.8,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 11,
-          "horse_name": "ログラール",
-          "predicted_score": -0.2879876001293591,
-          "odds": 19.1,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 4,
-          "horse_name": "カリーニョ",
-          "predicted_score": -0.3710295776543517,
-          "odds": 22.1,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 8,
-          "horse_name": "マイネルフーガ",
-          "predicted_score": -0.3728378420066076,
-          "odds": 29.8,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 3,
-          "horse_name": "スピンザブラッド",
-          "predicted_score": -0.47428253758757466,
-          "odds": 36.0,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 2,
-          "horse_name": "スパークリシャール",
-          "predicted_score": -0.540531105269172,
-          "odds": 43.2,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 12,
-          "horse_name": "ピンキープロミス",
-          "predicted_score": -0.6074589815797233,
-          "odds": 52.8,
-          "popularity": 12
-        },
-        {
-          "rank": 13,
-          "umaban": 7,
-          "horse_name": "マイネルブリックス",
-          "predicted_score": -0.6984247876214441,
-          "odds": 107.3,
-          "popularity": 13
-        }
-      ]
-    },
-    {
-      "race_id": "202605050812",
-      "race_name": "ジャパンＣ(G1)",
-      "venue": "東京",
-      "race_num": 12,
-      "post_time": "15:40",
-      "race_class": "オープン",
-      "course_type": "芝",
-      "distance_m": 2400,
-      "direction": "左",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 8,
-          "horse_name": "オンブズマン",
-          "predicted_score": 0.1792323722243943,
-          "odds": 4.8,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 16,
-          "horse_name": "ダノンデサイル",
-          "predicted_score": 0.1757977781531492,
-          "odds": 4.9,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 9,
-          "horse_name": "カランダガン",
-          "predicted_score": 0.1347967488373273,
-          "odds": 5.2,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 6,
-          "horse_name": "マスカレードボール",
-          "predicted_score": 0.02974054835843893,
-          "odds": 6.0,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 4,
-          "horse_name": "クロワデュノール",
-          "predicted_score": 0.006764960965939702,
-          "odds": 6.1,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 3,
-          "horse_name": "メイショウタバル",
-          "predicted_score": -0.06623378075281909,
-          "odds": 8.9,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 10,
-          "horse_name": "ミニーホーク",
-          "predicted_score": -0.2755831454353456,
-          "odds": 18.5,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 1,
-          "horse_name": "ヘデントール",
-          "predicted_score": -0.430177272923722,
-          "odds": 34.9,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 12,
-          "horse_name": "テアオ",
-          "predicted_score": -0.5113881220591745,
-          "odds": 37.4,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 5,
-          "horse_name": "シェイクユアハート",
-          "predicted_score": -0.5944862601427693,
-          "odds": 51.9,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 17,
-          "horse_name": "ゴリアット",
-          "predicted_score": -0.6186307043281037,
-          "odds": 67.1,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 2,
-          "horse_name": "コスモキュランダ",
-          "predicted_score": -0.6984247876214441,
-          "odds": 106.9,
-          "popularity": 15
-        },
-        {
-          "rank": 13,
-          "umaban": 14,
-          "horse_name": "タガノデュード",
-          "predicted_score": -0.6984247876214441,
-          "odds": 75.5,
-          "popularity": 12
-        },
-        {
-          "rank": 14,
-          "umaban": 7,
-          "horse_name": "ファイアンクランツ",
-          "predicted_score": -0.7002704513893521,
-          "odds": 105.7,
-          "popularity": 14
-        },
-        {
-          "rank": 15,
-          "umaban": 18,
-          "horse_name": "エシカルダイヤモンド",
-          "predicted_score": -0.7002704513893521,
-          "odds": 108.2,
-          "popularity": 16
-        },
-        {
-          "rank": 16,
-          "umaban": 13,
-          "horse_name": "アーバンシック",
-          "predicted_score": -0.7002704513893521,
-          "odds": 96.7,
-          "popularity": 13
-        },
-        {
-          "rank": 17,
-          "umaban": 11,
-          "horse_name": "ヴェルテンベルク",
-          "predicted_score": -0.8194195345105473,
-          "odds": 135.8,
-          "popularity": 17
-        },
-        {
-          "rank": 18,
-          "umaban": 15,
-          "horse_name": "エキサイトバイオ",
-          "predicted_score": -0.8363682759516758,
-          "odds": 188.6,
-          "popularity": 18
-        }
-      ]
-    },
-    {
-      "race_id": "202608050801",
-      "race_name": "２歳未勝利",
-      "venue": "京都",
-      "race_num": 1,
-      "post_time": "09:40",
-      "race_class": "未勝利",
-      "course_type": "ダート",
-      "distance_m": 1800,
-      "direction": "右",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 8,
-          "horse_name": "ハイウェイワン",
-          "predicted_score": 0.6875247190294436,
-          "odds": 1.6,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 6,
-          "horse_name": "ハレムスビ",
-          "predicted_score": 0.2638236977554863,
-          "odds": 4.0,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 1,
-          "horse_name": "ヴィクトマインド",
-          "predicted_score": 0.012745301785302782,
-          "odds": 8.5,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 3,
-          "horse_name": "リアルメッセージ",
-          "predicted_score": -0.1789842459749462,
-          "odds": 15.7,
-          "popularity": 5
-        },
-        {
-          "rank": 5,
-          "umaban": 12,
-          "horse_name": "バトルナイト",
-          "predicted_score": -0.17901506899217628,
-          "odds": 14.2,
-          "popularity": 4
-        },
-        {
-          "rank": 6,
-          "umaban": 9,
-          "horse_name": "フェイマスウルフ",
+          "horse_name": "タイセイリッター",
           "predicted_score": -0.32121040126560263,
-          "odds": 21.2,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 4,
-          "horse_name": "エコロルーク",
-          "predicted_score": -0.38206190079191926,
-          "odds": 24.9,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 2,
-          "horse_name": "アルギエバ",
-          "predicted_score": -0.4785176651085811,
-          "odds": 35.7,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 10,
-          "horse_name": "ディヴィニダッド",
-          "predicted_score": -0.6186307043281037,
-          "odds": 67.3,
+          "odds": 21.3,
           "popularity": 10
         },
         {
-          "rank": 10,
-          "umaban": 5,
-          "horse_name": "ギニー",
-          "predicted_score": -0.6186307043281037,
-          "odds": 58.4,
-          "popularity": 9
-        },
-        {
           "rank": 11,
-          "umaban": 11,
-          "horse_name": "スマートプルーフ",
-          "predicted_score": -0.7002704513893521,
-          "odds": 74.0,
+          "umaban": 6,
+          "horse_name": "コパノコーリング",
+          "predicted_score": -0.4342290264901094,
+          "odds": 33.6,
           "popularity": 11
         },
         {
           "rank": 12,
-          "umaban": 7,
-          "horse_name": "サンフォルティス",
-          "predicted_score": -0.8380263924820178,
-          "odds": 248.3,
+          "umaban": 15,
+          "horse_name": "ルフォーユー",
+          "predicted_score": -0.540531105269172,
+          "odds": 42.4,
           "popularity": 12
-        }
-      ]
-    },
-    {
-      "race_id": "202608050802",
-      "race_name": "２歳未勝利",
-      "venue": "京都",
-      "race_num": 2,
-      "post_time": "10:10",
-      "race_class": "未勝利",
-      "course_type": "芝",
-      "distance_m": 1800,
-      "direction": "右",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 4,
-          "horse_name": "エイシンジュゲム",
-          "predicted_score": 0.26986498418738314,
-          "odds": 3.0,
-          "popularity": 2
         },
         {
-          "rank": 2,
-          "umaban": 2,
-          "horse_name": "サウンドファイト",
-          "predicted_score": 0.26697326272598165,
-          "odds": 3.0,
-          "popularity": 1
-        },
-        {
-          "rank": 3,
-          "umaban": 9,
-          "horse_name": "ガランテリア",
-          "predicted_score": 0.15649196863362086,
-          "odds": 5.4,
-          "popularity": 4
-        },
-        {
-          "rank": 4,
-          "umaban": 6,
-          "horse_name": "ケーリュケイオン",
-          "predicted_score": 0.14260512255954355,
-          "odds": 5.4,
-          "popularity": 3
-        },
-        {
-          "rank": 5,
-          "umaban": 10,
-          "horse_name": "オミゴト",
-          "predicted_score": -0.13710535902629686,
-          "odds": 12.7,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 8,
-          "horse_name": "アルフレッド",
-          "predicted_score": -0.3252621548319901,
-          "odds": 21.6,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 1,
-          "horse_name": "エスヴェドラ",
-          "predicted_score": -0.3710295776543517,
-          "odds": 23.5,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 5,
-          "horse_name": "ナムラサフラン",
-          "predicted_score": -0.511464235543191,
-          "odds": 39.3,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 7,
-          "horse_name": "アルファマロン",
-          "predicted_score": -0.6186307043281037,
-          "odds": 61.1,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
+          "rank": 13,
           "umaban": 3,
-          "horse_name": "マイフレダ",
-          "predicted_score": -0.8363682759516758,
-          "odds": 179.9,
-          "popularity": 10
+          "horse_name": "ダイチマイスター",
+          "predicted_score": -0.6186307043281037,
+          "odds": 60.3,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 4,
+          "horse_name": "アッパレヤ",
+          "predicted_score": -0.664855280033905,
+          "odds": 69.4,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 16,
+          "horse_name": "タワーウマザンマイ",
+          "predicted_score": -0.6984247876214441,
+          "odds": 81.7,
+          "popularity": 16
+        },
+        {
+          "rank": 16,
+          "umaban": 2,
+          "horse_name": "クロスザナイル",
+          "predicted_score": -0.7002704513893521,
+          "odds": 80.6,
+          "popularity": 15
         }
       ]
     },
     {
-      "race_id": "202608050803",
-      "race_name": "２歳新馬",
-      "venue": "京都",
-      "race_num": 3,
-      "post_time": "10:40",
-      "race_class": "新馬",
+      "race_id": "202606050402",
+      "race_name": "２歳未勝利",
+      "venue": "中山",
+      "race_num": 2,
+      "post_time": "10:20",
+      "race_class": "未勝利",
       "course_type": "芝",
       "distance_m": 1200,
       "direction": "右",
@@ -1811,246 +160,429 @@
       "predictions": [
         {
           "rank": 1,
-          "umaban": 10,
-          "horse_name": "オタヴァ",
-          "predicted_score": 0.5735724642063748,
-          "odds": 2.7,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 3,
-          "horse_name": "メイショウカサミラ",
-          "predicted_score": 0.03311212295524277,
-          "odds": 5.9,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 6,
-          "horse_name": "イロアセヌ",
-          "predicted_score": 0.01469660572281797,
-          "odds": 6.7,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 4,
-          "horse_name": "スチールラン",
-          "predicted_score": -0.04979129723749099,
-          "odds": 8.2,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 2,
-          "horse_name": "ウインガウェイン",
-          "predicted_score": -0.1406324907463241,
-          "odds": 11.5,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
           "umaban": 13,
-          "horse_name": "ナムラルピナス",
-          "predicted_score": -0.1406324907463241,
-          "odds": 11.7,
-          "popularity": 7
-        },
-        {
-          "rank": 7,
-          "umaban": 7,
-          "horse_name": "ソヴァジーヌ",
-          "predicted_score": -0.1406324907463241,
-          "odds": 11.5,
-          "popularity": 6
-        },
-        {
-          "rank": 8,
-          "umaban": 11,
-          "horse_name": "メイショウオニクス",
-          "predicted_score": -0.2999910826930648,
-          "odds": 19.3,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 12,
-          "horse_name": "アビシニアン",
-          "predicted_score": -0.2999910826930648,
-          "odds": 20.2,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 9,
-          "horse_name": "フルスタック",
-          "predicted_score": -0.43971964691051496,
-          "odds": 31.3,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 1,
-          "horse_name": "ヴィシュヌ",
-          "predicted_score": -0.44246508896068865,
-          "odds": 33.3,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 5,
-          "horse_name": "クラナカン",
-          "predicted_score": -0.7002704513893521,
-          "odds": 83.4,
-          "popularity": 12
-        },
-        {
-          "rank": 13,
-          "umaban": 8,
-          "horse_name": "スーサンウィナー",
-          "predicted_score": -0.7002704513893521,
-          "odds": 92.1,
-          "popularity": 13
-        }
-      ]
-    },
-    {
-      "race_id": "202608050804",
-      "race_name": "３歳以上１勝クラス",
-      "venue": "京都",
-      "race_num": 4,
-      "post_time": "11:10",
-      "race_class": "1勝クラス",
-      "course_type": "ダート",
-      "distance_m": 1400,
-      "direction": "右",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 5,
-          "horse_name": "テーオーカイザー",
-          "predicted_score": 0.34718356310772364,
-          "odds": 2.7,
+          "horse_name": "アウアリイ",
+          "predicted_score": 0.2596739002638935,
+          "odds": 3.9,
           "popularity": 1
         },
         {
           "rank": 2,
-          "umaban": 11,
-          "horse_name": "バトルアックス",
-          "predicted_score": 0.09814533915353829,
-          "odds": 6.4,
+          "umaban": 1,
+          "horse_name": "バックトゥザスター",
+          "predicted_score": 0.082534263196928,
+          "odds": 6.0,
           "popularity": 2
         },
         {
           "rank": 3,
-          "umaban": 1,
-          "horse_name": "サトノリシャール",
-          "predicted_score": 0.08438094464584943,
-          "odds": 7.3,
+          "umaban": 9,
+          "horse_name": "ジョワリヴレ",
+          "predicted_score": 0.07654431744554964,
+          "odds": 6.3,
           "popularity": 3
         },
         {
           "rank": 4,
-          "umaban": 7,
-          "horse_name": "エブリデイ",
-          "predicted_score": 0.08344884227613425,
-          "odds": 8.0,
+          "umaban": 10,
+          "horse_name": "ユーサイコー",
+          "predicted_score": 0.07654431744554964,
+          "odds": 6.9,
           "popularity": 4
         },
         {
           "rank": 5,
-          "umaban": 14,
-          "horse_name": "ワンダーイロネ",
-          "predicted_score": 0.07725034823189192,
-          "odds": 8.1,
+          "umaban": 11,
+          "horse_name": "トーセンルルド",
+          "predicted_score": -0.015917478219036236,
+          "odds": 9.0,
           "popularity": 5
         },
         {
           "rank": 6,
-          "umaban": 6,
-          "horse_name": "エンダードラゴン",
-          "predicted_score": -0.029988789652553475,
-          "odds": 10.3,
+          "umaban": 7,
+          "horse_name": "アルパイングリーン",
+          "predicted_score": -0.07764758978057636,
+          "odds": 9.7,
           "popularity": 6
         },
         {
           "rank": 7,
-          "umaban": 9,
-          "horse_name": "ホウオウバローロ",
-          "predicted_score": -0.15732481802071102,
-          "odds": 13.2,
-          "popularity": 8
-        },
-        {
-          "rank": 8,
-          "umaban": 12,
-          "horse_name": "サントルドパリ",
-          "predicted_score": -0.15788526802419015,
-          "odds": 13.0,
+          "umaban": 8,
+          "horse_name": "ノーブルウィナー",
+          "predicted_score": -0.0903140150050204,
+          "odds": 10.8,
           "popularity": 7
         },
         {
+          "rank": 8,
+          "umaban": 3,
+          "horse_name": "レーヴデリオン",
+          "predicted_score": -0.14493946623283516,
+          "odds": 12.6,
+          "popularity": 8
+        },
+        {
           "rank": 9,
-          "umaban": 8,
-          "horse_name": "イッタレイッタレ",
-          "predicted_score": -0.3783795447237695,
-          "odds": 30.6,
+          "umaban": 14,
+          "horse_name": "セイウンイーリス",
+          "predicted_score": -0.3750813312207391,
+          "odds": 28.4,
           "popularity": 9
         },
         {
           "rank": 10,
-          "umaban": 4,
-          "horse_name": "フレイムスター",
-          "predicted_score": -0.511464235543191,
-          "odds": 38.3,
+          "umaban": 6,
+          "horse_name": "インキタトゥス",
+          "predicted_score": -0.3813083607285622,
+          "odds": 29.4,
           "popularity": 10
         },
         {
           "rank": 11,
-          "umaban": 10,
-          "horse_name": "デリュージョン",
-          "predicted_score": -0.6186307043281037,
-          "odds": 60.9,
+          "umaban": 4,
+          "horse_name": "ニシノミチビキ",
+          "predicted_score": -0.511464235543191,
+          "odds": 38.9,
           "popularity": 11
         },
         {
           "rank": 12,
-          "umaban": 2,
-          "horse_name": "ルーポ",
-          "predicted_score": -0.666700943801813,
-          "odds": 69.6,
+          "umaban": 16,
+          "horse_name": "フクチャンヨシ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 58.4,
           "popularity": 12
         },
         {
           "rank": 13,
-          "umaban": 3,
-          "horse_name": "レーヴドアンジュ",
-          "predicted_score": -0.8194195345105473,
-          "odds": 129.2,
+          "umaban": 15,
+          "horse_name": "エコロヴィータ",
+          "predicted_score": -0.6984247876214441,
+          "odds": 89.3,
           "popularity": 13
         },
         {
           "rank": 14,
-          "umaban": 13,
-          "horse_name": "バンダムソレール",
-          "predicted_score": -0.8194195345105473,
-          "odds": 158.3,
+          "umaban": 12,
+          "horse_name": "エバーメテオ",
+          "predicted_score": -0.7002704513893521,
+          "odds": 118.2,
           "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 5,
+          "horse_name": "フレンチネイル",
+          "predicted_score": -0.8515180434057198,
+          "odds": 415.1,
+          "popularity": 16
+        },
+        {
+          "rank": 16,
+          "umaban": 2,
+          "horse_name": "ウマッター",
+          "predicted_score": -0.8515180434057198,
+          "odds": 324.2,
+          "popularity": 15
         }
       ]
     },
     {
-      "race_id": "202608050806",
+      "race_id": "202606050403",
+      "race_name": "２歳未勝利",
+      "venue": "中山",
+      "race_num": 3,
+      "post_time": "10:50",
+      "race_class": "未勝利",
+      "course_type": "ダート",
+      "distance_m": 1800,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 4,
+          "horse_name": "プラチナリーフ",
+          "predicted_score": 0.35514195852979397,
+          "odds": 2.3,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 16,
+          "horse_name": "ニシノサキガケ",
+          "predicted_score": 0.2396831926996863,
+          "odds": 4.8,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 5,
+          "horse_name": "ソヴリンゲート",
+          "predicted_score": 0.059581972956189985,
+          "odds": 7.2,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 2,
+          "horse_name": "リュウゴリーベ",
+          "predicted_score": -0.08595508521963073,
+          "odds": 9.3,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 7,
+          "horse_name": "スクリプトール",
+          "predicted_score": -0.08666981003991339,
+          "odds": 10.6,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 15,
+          "horse_name": "アリソウミ",
+          "predicted_score": -0.2755831454353456,
+          "odds": 18.4,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 6,
+          "horse_name": "スムーズセイリング",
+          "predicted_score": -0.3002646278247379,
+          "odds": 19.1,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 11,
+          "horse_name": "タイセイアドーレ",
+          "predicted_score": -0.472950931204159,
+          "odds": 35.6,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 10,
+          "horse_name": "パラダイムシフト",
+          "predicted_score": -0.5113881220591745,
+          "odds": 39.6,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 9,
+          "horse_name": "ヤマトリンカーン",
+          "predicted_score": -0.5944862601427693,
+          "odds": 46.9,
+          "popularity": 11
+        },
+        {
+          "rank": 11,
+          "umaban": 3,
+          "horse_name": "ローグアン",
+          "predicted_score": -0.5944862601427693,
+          "odds": 46.8,
+          "popularity": 10
+        },
+        {
+          "rank": 12,
+          "umaban": 14,
+          "horse_name": "マイバーゲン",
+          "predicted_score": -0.6186307043281037,
+          "odds": 66.8,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 8,
+          "horse_name": "ゴルトシェーン",
+          "predicted_score": -0.664855280033905,
+          "odds": 71.0,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 1,
+          "horse_name": "ナニワダマシイ",
+          "predicted_score": -0.6984247876214441,
+          "odds": 76.2,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 13,
+          "horse_name": "メイクユーハッピー",
+          "predicted_score": -0.7002704513893521,
+          "odds": 91.2,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 12,
+          "horse_name": "オレガイチバンイイ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 123.6,
+          "popularity": 16
+        }
+      ]
+    },
+    {
+      "race_id": "202606050405",
       "race_name": "２歳新馬",
-      "venue": "京都",
-      "race_num": 6,
-      "post_time": "12:30",
+      "venue": "中山",
+      "race_num": 5,
+      "post_time": "12:10",
       "race_class": "新馬",
       "course_type": "芝",
-      "distance_m": 2000,
+      "distance_m": 1600,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 13,
+          "horse_name": "ハッピーダイフゴー",
+          "predicted_score": 0.5735724642063748,
+          "odds": 2.8,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 4,
+          "horse_name": "ストームセイル",
+          "predicted_score": 0.01469660572281797,
+          "odds": 7.2,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 16,
+          "horse_name": "コールドケース",
+          "predicted_score": 0.011422717997387718,
+          "odds": 7.9,
+          "popularity": 4
+        },
+        {
+          "rank": 4,
+          "umaban": 7,
+          "horse_name": "ミラベルプラム",
+          "predicted_score": 0.008581460006762983,
+          "odds": 7.7,
+          "popularity": 3
+        },
+        {
+          "rank": 5,
+          "umaban": 9,
+          "horse_name": "ジョイナーイメル",
+          "predicted_score": -0.11001464164473819,
+          "odds": 9.5,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 2,
+          "horse_name": "ユイノアトヅケ",
+          "predicted_score": -0.17545908618126893,
+          "odds": 14.2,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 5,
+          "horse_name": "フルグランフェット",
+          "predicted_score": -0.1824386235353133,
+          "odds": 14.4,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 1,
+          "horse_name": "レジュイサンス",
+          "predicted_score": -0.20689173210116749,
+          "odds": 14.8,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 11,
+          "horse_name": "アフタヌーンショウ",
+          "predicted_score": -0.4351659405080855,
+          "odds": 33.3,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 8,
+          "horse_name": "スリールドゥジョワ",
+          "predicted_score": -0.4812631071587548,
+          "odds": 36.3,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 14,
+          "horse_name": "シリアルトウショウ",
+          "predicted_score": -0.5113881220591745,
+          "odds": 37.8,
+          "popularity": 13
+        },
+        {
+          "rank": 12,
+          "umaban": 10,
+          "horse_name": "ミスターカナロア",
+          "predicted_score": -0.5113881220591745,
+          "odds": 37.5,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 6,
+          "horse_name": "サンフラワー",
+          "predicted_score": -0.5127197284425902,
+          "odds": 37.5,
+          "popularity": 11
+        },
+        {
+          "rank": 14,
+          "umaban": 12,
+          "horse_name": "ホワットアデイ",
+          "predicted_score": -0.5944862601427693,
+          "odds": 50.7,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 3,
+          "horse_name": "シャンパンマドラー",
+          "predicted_score": -0.666700943801813,
+          "odds": 69.2,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 15,
+          "horse_name": "ナムラファロス",
+          "predicted_score": -0.7002704513893521,
+          "odds": 75.3,
+          "popularity": 16
+        }
+      ]
+    },
+    {
+      "race_id": "202606050406",
+      "race_name": "２歳新馬",
+      "venue": "中山",
+      "race_num": 6,
+      "post_time": "12:40",
+      "race_class": "新馬",
+      "course_type": "ダート",
+      "distance_m": 1200,
       "direction": "右",
       "track_condition": null,
       "weather": null,
@@ -2058,123 +590,99 @@
         {
           "rank": 1,
           "umaban": 1,
-          "horse_name": "ゼヴィウス",
-          "predicted_score": 0.6787523960125854,
-          "odds": 1.9,
+          "horse_name": "エキサイトジャック",
+          "predicted_score": 0.28171107618183644,
+          "odds": 3.4,
           "popularity": 1
         },
         {
           "rank": 2,
-          "umaban": 8,
-          "horse_name": "ロードマイラヴァー",
-          "predicted_score": 0.2048758860010117,
+          "umaban": 4,
+          "horse_name": "ディジェイトシクン",
+          "predicted_score": 0.2495544772468167,
           "odds": 4.7,
           "popularity": 2
         },
         {
           "rank": 3,
-          "umaban": 10,
-          "horse_name": "リリークラウド",
-          "predicted_score": -0.11832437143699466,
-          "odds": 9.5,
-          "popularity": 3
+          "umaban": 9,
+          "horse_name": "アイアンペトラ",
+          "predicted_score": 0.012468701593272414,
+          "odds": 7.3,
+          "popularity": 4
         },
         {
           "rank": 4,
-          "umaban": 9,
-          "horse_name": "ゴールドバトラー",
-          "predicted_score": -0.19631289683334865,
-          "odds": 15.9,
-          "popularity": 5
+          "umaban": 2,
+          "horse_name": "トーケンギムレット",
+          "predicted_score": -0.0002709369865937164,
+          "odds": 6.5,
+          "popularity": 3
         },
         {
           "rank": 5,
           "umaban": 11,
-          "horse_name": "アワードストーリー",
-          "predicted_score": -0.20221366387675552,
-          "odds": 13.6,
-          "popularity": 4
+          "horse_name": "キープユアサイト",
+          "predicted_score": -0.04979129723749099,
+          "odds": 8.5,
+          "popularity": 5
         },
         {
           "rank": 6,
-          "umaban": 3,
-          "horse_name": "ウィスパーノート",
-          "predicted_score": -0.22385688414014135,
-          "odds": 16.4,
+          "umaban": 10,
+          "horse_name": "サクラベリール",
+          "predicted_score": -0.07897013190148078,
+          "odds": 9.0,
           "popularity": 6
         },
         {
           "rank": 7,
-          "umaban": 2,
-          "horse_name": "ミッキーリチャード",
-          "predicted_score": -0.26200669236806623,
-          "odds": 17.9,
+          "umaban": 7,
+          "horse_name": "ワンダーストーリー",
+          "predicted_score": -0.1406324907463241,
+          "odds": 11.7,
           "popularity": 7
         },
         {
           "rank": 8,
           "umaban": 6,
-          "horse_name": "フレアクラウン",
-          "predicted_score": -0.2999910826930648,
-          "odds": 19.2,
+          "horse_name": "カシノゴラッソ",
+          "predicted_score": -0.37726432347219274,
+          "odds": 21.9,
           "popularity": 8
         },
         {
           "rank": 9,
-          "umaban": 13,
-          "horse_name": "メネヴァード",
-          "predicted_score": -0.3793164587417456,
-          "odds": 29.8,
-          "popularity": 10
-        },
-        {
-          "rank": 10,
-          "umaban": 4,
-          "horse_name": "ドゥーンオール",
-          "predicted_score": -0.38206190079191926,
-          "odds": 23.4,
+          "umaban": 5,
+          "horse_name": "セブンキングダム",
+          "predicted_score": -0.38387016514417516,
+          "odds": 29.5,
           "popularity": 9
         },
         {
+          "rank": 10,
+          "umaban": 8,
+          "horse_name": "ピンクマジック",
+          "predicted_score": -0.4511650385531513,
+          "odds": 35.4,
+          "popularity": 10
+        },
+        {
           "rank": 11,
-          "umaban": 5,
-          "horse_name": "ゾーン",
-          "predicted_score": -0.6186307043281037,
-          "odds": 59.2,
+          "umaban": 3,
+          "horse_name": "ノーブルスティール",
+          "predicted_score": -0.4812631071587548,
+          "odds": 36.8,
           "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 7,
-          "horse_name": "ジュンスターダム",
-          "predicted_score": -0.666700943801813,
-          "odds": 68.5,
-          "popularity": 12
-        },
-        {
-          "rank": 13,
-          "umaban": 14,
-          "horse_name": "ジーティーチャーリ",
-          "predicted_score": -0.7873781845614596,
-          "odds": 121.8,
-          "popularity": 13
-        },
-        {
-          "rank": 14,
-          "umaban": 12,
-          "horse_name": "コパノプリンストン",
-          "predicted_score": -0.8194195345105473,
-          "odds": 127.5,
-          "popularity": 14
         }
       ]
     },
     {
-      "race_id": "202608050807",
-      "race_name": "３歳以上１勝クラス",
-      "venue": "京都",
+      "race_id": "202606050407",
+      "race_name": "２歳１勝クラス",
+      "venue": "中山",
       "race_num": 7,
-      "post_time": "13:00",
+      "post_time": "13:10",
       "race_class": "1勝クラス",
       "course_type": "ダート",
       "distance_m": 1800,
@@ -2184,133 +692,3260 @@
       "predictions": [
         {
           "rank": 1,
-          "umaban": 11,
-          "horse_name": "マーゴットバディ",
-          "predicted_score": 0.2534810703385244,
-          "odds": 3.2,
-          "popularity": 1
+          "umaban": 5,
+          "horse_name": "ホウオウマジカル",
+          "predicted_score": 0.18671051251768409,
+          "odds": 4.2,
+          "popularity": 2
         },
         {
           "rank": 2,
           "umaban": 6,
-          "horse_name": "エチゴドラゴン",
-          "predicted_score": 0.08843622018591757,
-          "odds": 6.5,
-          "popularity": 3
+          "horse_name": "モルスリール",
+          "predicted_score": 0.18671051251768409,
+          "odds": 4.0,
+          "popularity": 1
         },
         {
           "rank": 3,
           "umaban": 10,
-          "horse_name": "エイシンティザー",
-          "predicted_score": 0.07025418253208782,
-          "odds": 6.1,
-          "popularity": 2
+          "horse_name": "ウラノグラフィア",
+          "predicted_score": 0.13770522344385308,
+          "odds": 5.2,
+          "popularity": 3
         },
         {
           "rank": 4,
-          "umaban": 5,
-          "horse_name": "ビービーバザーク",
-          "predicted_score": 0.06565909091510963,
-          "odds": 6.7,
-          "popularity": 4
+          "umaban": 2,
+          "horse_name": "ヘイヴァイタヒチ",
+          "predicted_score": -0.10813216141527009,
+          "odds": 10.3,
+          "popularity": 5
         },
         {
           "rank": 5,
-          "umaban": 3,
-          "horse_name": "アイランド",
-          "predicted_score": -0.005828212939404627,
-          "odds": 8.7,
-          "popularity": 5
+          "umaban": 1,
+          "horse_name": "ホウオウシュウ",
+          "predicted_score": -0.10813216141527009,
+          "odds": 10.0,
+          "popularity": 4
         },
         {
           "rank": 6,
           "umaban": 13,
-          "horse_name": "ララディアーブル",
-          "predicted_score": -0.161024309420165,
-          "odds": 14.1,
+          "horse_name": "ヒゲキリ",
+          "predicted_score": -0.19907269423092006,
+          "odds": 15.1,
           "popularity": 6
         },
         {
           "rank": 7,
-          "umaban": 8,
-          "horse_name": "アラムシャピラス",
-          "predicted_score": -0.20031028447564395,
-          "odds": 14.5,
+          "umaban": 4,
+          "horse_name": "ガヤーズサムライ",
+          "predicted_score": -0.22403397736937503,
+          "odds": 16.4,
           "popularity": 7
         },
         {
           "rank": 8,
-          "umaban": 14,
-          "horse_name": "メイショウオグマ",
-          "predicted_score": -0.368284135604178,
-          "odds": 27.5,
-          "popularity": 10
+          "umaban": 9,
+          "horse_name": "デミアン",
+          "predicted_score": -0.28549142971757513,
+          "odds": 19.1,
+          "popularity": 8
         },
         {
           "rank": 9,
-          "umaban": 9,
-          "horse_name": "ポップアップ",
-          "predicted_score": -0.3730291959511863,
-          "odds": 23.0,
+          "umaban": 15,
+          "horse_name": "テンユメノオーロラ",
+          "predicted_score": -0.28576497484924823,
+          "odds": 19.1,
           "popularity": 9
         },
         {
           "rank": 10,
-          "umaban": 15,
-          "horse_name": "ラミエルノムスコ",
+          "umaban": 12,
+          "horse_name": "ベルウッドワタル",
           "predicted_score": -0.3750813312207391,
-          "odds": 29.1,
-          "popularity": 11
+          "odds": 29.6,
+          "popularity": 10
         },
         {
           "rank": 11,
-          "umaban": 2,
-          "horse_name": "ピエナブラック",
-          "predicted_score": -0.3750813312207391,
-          "odds": 22.8,
-          "popularity": 8
+          "umaban": 3,
+          "horse_name": "ファブリック",
+          "predicted_score": -0.3796350376231687,
+          "odds": 29.7,
+          "popularity": 11
         },
         {
           "rank": 12,
-          "umaban": 7,
-          "horse_name": "ルシャリオ",
-          "predicted_score": -0.44120959606128957,
-          "odds": 32.4,
+          "umaban": 8,
+          "horse_name": "テールエメール",
+          "predicted_score": -0.5570813479841447,
+          "odds": 45.1,
           "popularity": 12
         },
         {
           "rank": 13,
-          "umaban": 4,
-          "horse_name": "アーディアイリ",
-          "predicted_score": -0.6186307043281037,
-          "odds": 54.9,
+          "umaban": 11,
+          "horse_name": "ハイビスカス",
+          "predicted_score": -0.5944862601427693,
+          "odds": 51.5,
           "popularity": 13
         },
         {
           "rank": 14,
-          "umaban": 1,
-          "horse_name": "シーリュウシー",
-          "predicted_score": -0.6984247876214441,
-          "odds": 76.1,
+          "umaban": 7,
+          "horse_name": "サクセスボーイ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 58.6,
           "popularity": 14
         },
         {
           "rank": 15,
-          "umaban": 12,
-          "horse_name": "ワールドキッス",
-          "predicted_score": -0.7002704513893521,
-          "odds": 118.7,
+          "umaban": 14,
+          "horse_name": "マイセイバー",
+          "predicted_score": -0.6186307043281037,
+          "odds": 61.4,
           "popularity": 15
         }
       ]
     },
     {
-      "race_id": "202608050808",
-      "race_name": "３歳以上２勝クラス",
-      "venue": "京都",
+      "race_id": "202606050408",
+      "race_name": "３歳以上１勝クラス",
+      "venue": "中山",
+      "race_num": 8,
+      "post_time": "13:40",
+      "race_class": "1勝クラス",
+      "course_type": "ダート",
+      "distance_m": 2500,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 7,
+          "horse_name": "ターフクリスタル",
+          "predicted_score": 0.2215039204132117,
+          "odds": 5.2,
+          "popularity": 2
+        },
+        {
+          "rank": 2,
+          "umaban": 5,
+          "horse_name": "スノーディーヴァ",
+          "predicted_score": 0.18275013321549516,
+          "odds": 4.9,
+          "popularity": 1
+        },
+        {
+          "rank": 3,
+          "umaban": 4,
+          "horse_name": "トライゴーニック",
+          "predicted_score": 0.1331179301140336,
+          "odds": 5.6,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 2,
+          "horse_name": "ヴァレンティーニ",
+          "predicted_score": 0.07333413458226933,
+          "odds": 6.0,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 9,
+          "horse_name": "アイアムジャイアン",
+          "predicted_score": 0.06396339632102292,
+          "odds": 6.7,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 13,
+          "horse_name": "サングラント",
+          "predicted_score": -0.07554896717089848,
+          "odds": 11.3,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 8,
+          "horse_name": "ミスターエメラルド",
+          "predicted_score": -0.12007974340753669,
+          "odds": 12.0,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 1,
+          "horse_name": "シャフメラン",
+          "predicted_score": -0.23679383131977216,
+          "odds": 17.3,
+          "popularity": 9
+        },
+        {
+          "rank": 9,
+          "umaban": 10,
+          "horse_name": "ペネトレイトゴー",
+          "predicted_score": -0.23686612447344016,
+          "odds": 16.9,
+          "popularity": 8
+        },
+        {
+          "rank": 10,
+          "umaban": 12,
+          "horse_name": "ウインターブレス",
+          "predicted_score": -0.44983343216973565,
+          "odds": 35.4,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 3,
+          "horse_name": "ゴールドビリーヴ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 54.2,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 6,
+          "horse_name": "カイトヴィント",
+          "predicted_score": -0.6984247876214441,
+          "odds": 112.4,
+          "popularity": 13
+        },
+        {
+          "rank": 13,
+          "umaban": 11,
+          "horse_name": "リアルショット",
+          "predicted_score": -0.6984247876214441,
+          "odds": 83.0,
+          "popularity": 12
+        }
+      ]
+    },
+    {
+      "race_id": "202606050409",
+      "race_name": "霞ヶ浦特別(2勝クラス)",
+      "venue": "中山",
+      "race_num": 9,
+      "post_time": "14:10",
+      "race_class": null,
+      "course_type": "芝",
+      "distance_m": 1800,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 14,
+          "horse_name": "ドッグウッド",
+          "predicted_score": 0.2596407859259579,
+          "odds": 3.1,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 13,
+          "horse_name": "フリーヤ",
+          "predicted_score": 0.23949102370278477,
+          "odds": 3.9,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 11,
+          "horse_name": "ウェイクフィールド",
+          "predicted_score": 0.08632352989597503,
+          "odds": 5.8,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 5,
+          "horse_name": "ウィンターベル",
+          "predicted_score": -0.08311606158220809,
+          "odds": 11.0,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 9,
+          "horse_name": "ワザモノ",
+          "predicted_score": -0.17966622149065034,
+          "odds": 13.4,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 6,
+          "horse_name": "カクウチ",
+          "predicted_score": -0.18381033165647176,
+          "odds": 15.3,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 1,
+          "horse_name": "スタニングヴュー",
+          "predicted_score": -0.2605256420530583,
+          "odds": 18.6,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 10,
+          "horse_name": "ヤマニンガラッシア",
+          "predicted_score": -0.3730291959511863,
+          "odds": 26.7,
+          "popularity": 9
+        },
+        {
+          "rank": 9,
+          "umaban": 2,
+          "horse_name": "マイネルフォルツァ",
+          "predicted_score": -0.38206190079191926,
+          "odds": 23.6,
+          "popularity": 8
+        },
+        {
+          "rank": 10,
+          "umaban": 7,
+          "horse_name": "ミッドセンチュリー",
+          "predicted_score": -0.4354845193895085,
+          "odds": 33.6,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 15,
+          "horse_name": "キーウェーブ",
+          "predicted_score": -0.47718605872516545,
+          "odds": 36.7,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 4,
+          "horse_name": "スワローシチー",
+          "predicted_score": -0.48000761425935573,
+          "odds": 36.7,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 12,
+          "horse_name": "ペッレグリーニ",
+          "predicted_score": -0.5605706796979564,
+          "odds": 44.6,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 8,
+          "horse_name": "メランジェ",
+          "predicted_score": -0.5944862601427693,
+          "odds": 49.8,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 3,
+          "horse_name": "バセリーナ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 147.6,
+          "popularity": 15
+        }
+      ]
+    },
+    {
+      "race_id": "202606050410",
+      "race_name": "師走Ｓ(L)",
+      "venue": "中山",
+      "race_num": 10,
+      "post_time": "14:45",
+      "race_class": "オープン",
+      "course_type": "ダート",
+      "distance_m": 1800,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 9,
+          "horse_name": "ヘニーガイスト",
+          "predicted_score": 0.3630630287388046,
+          "odds": 2.6,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 13,
+          "horse_name": "サムシャイン",
+          "predicted_score": 0.23557251280207223,
+          "odds": 4.2,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 1,
+          "horse_name": "メリークリスマス",
+          "predicted_score": 0.023363073674634124,
+          "odds": 6.3,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 8,
+          "horse_name": "ワイドブリザード",
+          "predicted_score": -0.16092421379650995,
+          "odds": 12.3,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 12,
+          "horse_name": "レディーフランシス",
+          "predicted_score": -0.18923531062155086,
+          "odds": 15.2,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 4,
+          "horse_name": "ピカピカサンダー",
+          "predicted_score": -0.25155534563149745,
+          "odds": 16.8,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 7,
+          "horse_name": "リビアングラス",
+          "predicted_score": -0.2668000208995566,
+          "odds": 18.3,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 6,
+          "horse_name": "スナークラファエロ",
+          "predicted_score": -0.3280075968821638,
+          "odds": 21.7,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 14,
+          "horse_name": "ヒルノハンブルク",
+          "predicted_score": -0.3730291959511863,
+          "odds": 24.9,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 11,
+          "horse_name": "トリリオンボーイ",
+          "predicted_score": -0.430930812987079,
+          "odds": 34.4,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 2,
+          "horse_name": "チュウワクリスエス",
+          "predicted_score": -0.5127197284425902,
+          "odds": 40.7,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 10,
+          "horse_name": "ロードプレジール",
+          "predicted_score": -0.6074589815797233,
+          "odds": 53.2,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 15,
+          "horse_name": "オーケーバーディー",
+          "predicted_score": -0.6186307043281037,
+          "odds": 63.3,
+          "popularity": 14
+        },
+        {
+          "rank": 14,
+          "umaban": 5,
+          "horse_name": "ピュアキアン",
+          "predicted_score": -0.6186307043281037,
+          "odds": 54.4,
+          "popularity": 13
+        },
+        {
+          "rank": 15,
+          "umaban": 3,
+          "horse_name": "シャルクハフト",
+          "predicted_score": -0.6984247876214441,
+          "odds": 96.4,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 16,
+          "horse_name": "ダイシンピスケス",
+          "predicted_score": -0.8194195345105473,
+          "odds": 147.9,
+          "popularity": 16
+        }
+      ]
+    },
+    {
+      "race_id": "202606050411",
+      "race_name": "カペラＳ(G3)",
+      "venue": "中山",
+      "race_num": 11,
+      "post_time": "15:20",
+      "race_class": "オープン",
+      "course_type": "ダート",
+      "distance_m": 1200,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 3,
+          "horse_name": "ドラゴンウェルズ",
+          "predicted_score": 0.35102260130540475,
+          "odds": 2.5,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 14,
+          "horse_name": "ベストグリーン",
+          "predicted_score": 0.040489807481999734,
+          "odds": 5.9,
+          "popularity": 3
+        },
+        {
+          "rank": 3,
+          "umaban": 8,
+          "horse_name": "ヤマニンチェルキ",
+          "predicted_score": 0.036682138035186024,
+          "odds": 5.9,
+          "popularity": 2
+        },
+        {
+          "rank": 4,
+          "umaban": 11,
+          "horse_name": "インビンシブルパパ",
+          "predicted_score": -0.0645375432306593,
+          "odds": 9.2,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 9,
+          "horse_name": "マーゴットゲイン",
+          "predicted_score": -0.06837539993656125,
+          "odds": 9.9,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 10,
+          "horse_name": "エコロレーヴ",
+          "predicted_score": -0.13396258793615765,
+          "odds": 11.4,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 5,
+          "horse_name": "ガビーズシスター",
+          "predicted_score": -0.3730291959511863,
+          "odds": 23.1,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 6,
+          "horse_name": "ジョーローリット",
+          "predicted_score": -0.3730291959511863,
+          "odds": 27.2,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 16,
+          "horse_name": "ドンアミティエ",
+          "predicted_score": -0.540531105269172,
+          "odds": 42.3,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 13,
+          "horse_name": "モンドプリューム",
+          "predicted_score": -0.5605706796979564,
+          "odds": 45.8,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 12,
+          "horse_name": "クロジシジョー",
+          "predicted_score": -0.5944862601427693,
+          "odds": 49.9,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 4,
+          "horse_name": "クラスペディア",
+          "predicted_score": -0.6074589815797233,
+          "odds": 53.2,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 2,
+          "horse_name": "サンライズアムール",
+          "predicted_score": -0.6186307043281037,
+          "odds": 65.0,
+          "popularity": 14
+        },
+        {
+          "rank": 14,
+          "umaban": 7,
+          "horse_name": "ブレーザー",
+          "predicted_score": -0.6186307043281037,
+          "odds": 57.2,
+          "popularity": 13
+        },
+        {
+          "rank": 15,
+          "umaban": 15,
+          "horse_name": "モズナナスター",
+          "predicted_score": -0.664855280033905,
+          "odds": 69.3,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 1,
+          "horse_name": "ナムラフランク",
+          "predicted_score": -0.7002704513893521,
+          "odds": 90.2,
+          "popularity": 16
+        }
+      ]
+    },
+    {
+      "race_id": "202606050412",
+      "race_name": "３歳以上１勝クラス",
+      "venue": "中山",
+      "race_num": 12,
+      "post_time": "16:15",
+      "race_class": "1勝クラス",
+      "course_type": "芝",
+      "distance_m": 1800,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 1,
+          "horse_name": "サンヴィクトワール",
+          "predicted_score": 0.1981744608804209,
+          "odds": 3.7,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 13,
+          "horse_name": "マカレイ",
+          "predicted_score": 0.17805114308424239,
+          "odds": 4.6,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 4,
+          "horse_name": "ホールドザデイ",
+          "predicted_score": 0.1411141273910534,
+          "odds": 5.3,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 14,
+          "horse_name": "メリザンド",
+          "predicted_score": 0.08907157620204673,
+          "odds": 6.4,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 6,
+          "horse_name": "リスレジャンデール",
+          "predicted_score": 0.0802282695646661,
+          "odds": 6.8,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 10,
+          "horse_name": "ゴバド",
+          "predicted_score": -0.12007974340753669,
+          "odds": 11.4,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 3,
+          "horse_name": "ダイユウアレグロ",
+          "predicted_score": -0.3232625365351555,
+          "odds": 21.4,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 2,
+          "horse_name": "トレベルオール",
+          "predicted_score": -0.5057391588714101,
+          "odds": 39.1,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 12,
+          "horse_name": "セーヌデローヴ",
+          "predicted_score": -0.5570813479841447,
+          "odds": 46.1,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 15,
+          "horse_name": "ポポラヴィスタ",
+          "predicted_score": -0.5944862601427693,
+          "odds": 50.3,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 16,
+          "horse_name": "シックスパック",
+          "predicted_score": -0.5944862601427693,
+          "odds": 50.8,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 8,
+          "horse_name": "ウインドラート",
+          "predicted_score": -0.6186307043281037,
+          "odds": 53.5,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 11,
+          "horse_name": "ドゥーニ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 65.8,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 7,
+          "horse_name": "アレクレア",
+          "predicted_score": -0.6984247876214441,
+          "odds": 88.4,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 9,
+          "horse_name": "クモヒトツナイ",
+          "predicted_score": -0.8380263924820178,
+          "odds": 255.3,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 5,
+          "horse_name": "ウーバーストロング",
+          "predicted_score": -0.8515180434057198,
+          "odds": 317.9,
+          "popularity": 16
+        }
+      ]
+    },
+    {
+      "race_id": "202607040401",
+      "race_name": "２歳未勝利",
+      "venue": "中京",
+      "race_num": 1,
+      "post_time": "09:40",
+      "race_class": "未勝利",
+      "course_type": "ダート",
+      "distance_m": 1800,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 12,
+          "horse_name": "ミール",
+          "predicted_score": 0.26444468381775993,
+          "odds": 3.7,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 5,
+          "horse_name": "ヴェールダムール",
+          "predicted_score": 0.2609683381406233,
+          "odds": 5.4,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 7,
+          "horse_name": "パクスフェリーチェ",
+          "predicted_score": 0.07870273561952536,
+          "odds": 6.7,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 13,
+          "horse_name": "サンアンドスターズ",
+          "predicted_score": 0.045386436190808024,
+          "odds": 8.6,
+          "popularity": 5
+        },
+        {
+          "rank": 5,
+          "umaban": 6,
+          "horse_name": "ハタシロサクラ",
+          "predicted_score": 0.00573857960643066,
+          "odds": 8.5,
+          "popularity": 4
+        },
+        {
+          "rank": 6,
+          "umaban": 9,
+          "horse_name": "ミラクルケリー",
+          "predicted_score": -0.15782566628343403,
+          "odds": 14.0,
+          "popularity": 7
+        },
+        {
+          "rank": 7,
+          "umaban": 10,
+          "horse_name": "ヴェールネージュ",
+          "predicted_score": -0.16271135370571568,
+          "odds": 12.9,
+          "popularity": 6
+        },
+        {
+          "rank": 8,
+          "umaban": 11,
+          "horse_name": "ラブシンフォニー",
+          "predicted_score": -0.23679383131977216,
+          "odds": 17.7,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 3,
+          "horse_name": "ソーハッピー",
+          "predicted_score": -0.2977684574129538,
+          "odds": 19.5,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 8,
+          "horse_name": "マリンテティス",
+          "predicted_score": -0.37726432347219274,
+          "odds": 23.2,
+          "popularity": 11
+        },
+        {
+          "rank": 11,
+          "umaban": 4,
+          "horse_name": "サイモンククナ",
+          "predicted_score": -0.37801014722553183,
+          "odds": 26.6,
+          "popularity": 12
+        },
+        {
+          "rank": 12,
+          "umaban": 2,
+          "horse_name": "ドッカイッチャッテ",
+          "predicted_score": -0.38206190079191926,
+          "odds": 22.9,
+          "popularity": 10
+        },
+        {
+          "rank": 13,
+          "umaban": 1,
+          "horse_name": "ティンクルピクシー",
+          "predicted_score": -0.44120959606128957,
+          "odds": 32.6,
+          "popularity": 13
+        }
+      ]
+    },
+    {
+      "race_id": "202607040402",
+      "race_name": "２歳未勝利",
+      "venue": "中京",
+      "race_num": 2,
+      "post_time": "10:10",
+      "race_class": "未勝利",
+      "course_type": "ダート",
+      "distance_m": 1200,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 1,
+          "horse_name": "ヴァーヴイレヴン",
+          "predicted_score": 0.29001944435973503,
+          "odds": 3.9,
+          "popularity": 2
+        },
+        {
+          "rank": 2,
+          "umaban": 13,
+          "horse_name": "シングインザレイン",
+          "predicted_score": 0.2594298937920385,
+          "odds": 3.5,
+          "popularity": 1
+        },
+        {
+          "rank": 3,
+          "umaban": 6,
+          "horse_name": "ギムナシオン",
+          "predicted_score": 0.015586559775927518,
+          "odds": 8.4,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 12,
+          "horse_name": "ソットマツモト",
+          "predicted_score": -0.032109058997586495,
+          "odds": 9.2,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 15,
+          "horse_name": "クレセンティア",
+          "predicted_score": -0.07260988081118103,
+          "odds": 10.1,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 10,
+          "horse_name": "リラドンナ",
+          "predicted_score": -0.11162967775155737,
+          "odds": 11.3,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 11,
+          "horse_name": "ウィナーズクロノ",
+          "predicted_score": -0.32121040126560263,
+          "odds": 21.4,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 14,
+          "horse_name": "シャイック",
+          "predicted_score": -0.37526470517535815,
+          "odds": 27.5,
+          "popularity": 10
+        },
+        {
+          "rank": 9,
+          "umaban": 5,
+          "horse_name": "アーバーバイティ",
+          "predicted_score": -0.375958011955979,
+          "odds": 25.1,
+          "popularity": 8
+        },
+        {
+          "rank": 10,
+          "umaban": 3,
+          "horse_name": "メイショウソウハ",
+          "predicted_score": -0.38206190079191926,
+          "odds": 26.0,
+          "popularity": 9
+        },
+        {
+          "rank": 11,
+          "umaban": 16,
+          "horse_name": "ウィアレギア",
+          "predicted_score": -0.4351659405080855,
+          "odds": 32.6,
+          "popularity": 12
+        },
+        {
+          "rank": 12,
+          "umaban": 8,
+          "horse_name": "ソフィアビルド",
+          "predicted_score": -0.44246508896068865,
+          "odds": 31.8,
+          "popularity": 11
+        },
+        {
+          "rank": 13,
+          "umaban": 4,
+          "horse_name": "ソウラスフロス",
+          "predicted_score": -0.511464235543191,
+          "odds": 38.0,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 9,
+          "horse_name": "コールドスリープ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 62.1,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 7,
+          "horse_name": "ナムラルピナス",
+          "predicted_score": -0.666700943801813,
+          "odds": 73.5,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 2,
+          "horse_name": "コテパン",
+          "predicted_score": -0.7002704513893521,
+          "odds": 88.2,
+          "popularity": 16
+        }
+      ]
+    },
+    {
+      "race_id": "202607040403",
+      "race_name": "３歳以上１勝クラス",
+      "venue": "中京",
+      "race_num": 3,
+      "post_time": "10:40",
+      "race_class": "1勝クラス",
+      "course_type": "ダート",
+      "distance_m": 1400,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 11,
+          "horse_name": "バケラッタ",
+          "predicted_score": 0.26456821889354326,
+          "odds": 4.3,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 10,
+          "horse_name": "メイショウアボット",
+          "predicted_score": 0.24841474887998277,
+          "odds": 4.3,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 4,
+          "horse_name": "タガノシルフィー",
+          "predicted_score": 0.12550593255852943,
+          "odds": 5.6,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 6,
+          "horse_name": "レイズレガシー",
+          "predicted_score": 0.08110705692041918,
+          "odds": 7.8,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 12,
+          "horse_name": "レピュニット",
+          "predicted_score": -0.0037502409451136342,
+          "odds": 9.0,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 2,
+          "horse_name": "テンハートビート",
+          "predicted_score": -0.029988789652553475,
+          "odds": 9.9,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 13,
+          "horse_name": "コーシューパンジャ",
+          "predicted_score": -0.15788526802419015,
+          "odds": 13.9,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 1,
+          "horse_name": "グランセレスト",
+          "predicted_score": -0.38206190079191926,
+          "odds": 25.2,
+          "popularity": 9
+        },
+        {
+          "rank": 9,
+          "umaban": 3,
+          "horse_name": "タイセイモノリス",
+          "predicted_score": -0.38206190079191926,
+          "odds": 24.7,
+          "popularity": 8
+        },
+        {
+          "rank": 10,
+          "umaban": 7,
+          "horse_name": "ドルチェミスト",
+          "predicted_score": -0.4384133353943012,
+          "odds": 34.8,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 5,
+          "horse_name": "ロードヴェルテクス",
+          "predicted_score": -0.4526549877039258,
+          "odds": 35.1,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 14,
+          "horse_name": "シャープインサイト",
+          "predicted_score": -0.5944862601427693,
+          "odds": 51.6,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 15,
+          "horse_name": "ジャーナーリア",
+          "predicted_score": -0.6186307043281037,
+          "odds": 57.6,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 8,
+          "horse_name": "サマーブリザード",
+          "predicted_score": -0.6984247876214441,
+          "odds": 84.8,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 9,
+          "horse_name": "クラインシュミット",
+          "predicted_score": -0.7002704513893521,
+          "odds": 111.0,
+          "popularity": 15
+        }
+      ]
+    },
+    {
+      "race_id": "202607040404",
+      "race_name": "２歳未勝利",
+      "venue": "中京",
+      "race_num": 4,
+      "post_time": "11:10",
+      "race_class": "未勝利",
+      "course_type": "芝",
+      "distance_m": 2000,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 10,
+          "horse_name": "シホノノービレ",
+          "predicted_score": 0.6787523960125854,
+          "odds": 1.9,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 12,
+          "horse_name": "ミラクルミナクル",
+          "predicted_score": 0.27407085051940916,
+          "odds": 3.6,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 13,
+          "horse_name": "リカジョンファンク",
+          "predicted_score": 0.06465126654787788,
+          "odds": 7.6,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 3,
+          "horse_name": "トーアロイガル",
+          "predicted_score": -0.11638565908610854,
+          "odds": 9.9,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 8,
+          "horse_name": "ダルマッコ",
+          "predicted_score": -0.21044771491207484,
+          "odds": 15.0,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 11,
+          "horse_name": "ゲットザピーク",
+          "predicted_score": -0.3793164587417456,
+          "odds": 30.2,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 2,
+          "horse_name": "コスモコジオスコ",
+          "predicted_score": -0.5127197284425902,
+          "odds": 40.2,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 6,
+          "horse_name": "ダノンブレイズ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 66.7,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 16,
+          "horse_name": "コパノプリンストン",
+          "predicted_score": -0.666700943801813,
+          "odds": 73.0,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 17,
+          "horse_name": "スナークルーベンス",
+          "predicted_score": -0.6984247876214441,
+          "odds": 77.1,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 14,
+          "horse_name": "ダークアベンジャー",
+          "predicted_score": -0.6984247876214441,
+          "odds": 89.8,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 9,
+          "horse_name": "マイネルオレオル",
+          "predicted_score": -0.7002704513893521,
+          "odds": 113.9,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 1,
+          "horse_name": "ワンコール",
+          "predicted_score": -0.8194195345105473,
+          "odds": 127.6,
+          "popularity": 15
+        },
+        {
+          "rank": 14,
+          "umaban": 7,
+          "horse_name": "マイネルサリーレ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 124.5,
+          "popularity": 13
+        },
+        {
+          "rank": 15,
+          "umaban": 5,
+          "horse_name": "ヴィンチェローズ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 126.1,
+          "popularity": 14
+        },
+        {
+          "rank": 16,
+          "umaban": 4,
+          "horse_name": "マイネルカエルラ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 139.8,
+          "popularity": 16
+        },
+        {
+          "rank": 17,
+          "umaban": 15,
+          "horse_name": "ヴェットビルズ",
+          "predicted_score": -0.8380263924820178,
+          "odds": 217.1,
+          "popularity": 17
+        }
+      ]
+    },
+    {
+      "race_id": "202607040405",
+      "race_name": "２歳新馬",
+      "venue": "中京",
+      "race_num": 5,
+      "post_time": "12:00",
+      "race_class": "新馬",
+      "course_type": "ダート",
+      "distance_m": 1800,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 2,
+          "horse_name": "ダブルマチュアード",
+          "predicted_score": 0.4128861691934659,
+          "odds": 2.9,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 8,
+          "horse_name": "ジーティーキンセイ",
+          "predicted_score": 0.010543930641634622,
+          "odds": 6.4,
+          "popularity": 3
+        },
+        {
+          "rank": 3,
+          "umaban": 7,
+          "horse_name": "マノアヴァレー",
+          "predicted_score": 0.010543930641634622,
+          "odds": 6.3,
+          "popularity": 2
+        },
+        {
+          "rank": 4,
+          "umaban": 3,
+          "horse_name": "アマブレ",
+          "predicted_score": 0.004480184672820716,
+          "odds": 6.4,
+          "popularity": 5
+        },
+        {
+          "rank": 5,
+          "umaban": 1,
+          "horse_name": "ラッキーグロリー",
+          "predicted_score": 0.0022522805432751572,
+          "odds": 6.4,
+          "popularity": 4
+        },
+        {
+          "rank": 6,
+          "umaban": 5,
+          "horse_name": "コナーユキ",
+          "predicted_score": -0.06898640436333972,
+          "odds": 8.7,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 4,
+          "horse_name": "ソウルレガシー",
+          "predicted_score": -0.15157393720990853,
+          "odds": 12.7,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 6,
+          "horse_name": "ファイネストラン",
+          "predicted_score": -0.15157393720990853,
+          "odds": 12.7,
+          "popularity": 8
+        }
+      ]
+    },
+    {
+      "race_id": "202607040406",
+      "race_name": "３歳以上１勝クラス",
+      "venue": "中京",
+      "race_num": 6,
+      "post_time": "12:30",
+      "race_class": "1勝クラス",
+      "course_type": "ダート",
+      "distance_m": 1200,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 6,
+          "horse_name": "アメリカンビヨンド",
+          "predicted_score": 0.572963402017161,
+          "odds": 2.5,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 5,
+          "horse_name": "ビスケットアソート",
+          "predicted_score": 0.2572670817086008,
+          "odds": 3.2,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 10,
+          "horse_name": "パヴィーア",
+          "predicted_score": 0.09389712413313583,
+          "odds": 6.9,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 12,
+          "horse_name": "サンライズジュピタ",
+          "predicted_score": -0.11545854182128246,
+          "odds": 11.9,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 4,
+          "horse_name": "ダイイズキャスト",
+          "predicted_score": -0.1609169398971426,
+          "odds": 14.6,
+          "popularity": 6
+        },
+        {
+          "rank": 6,
+          "umaban": 11,
+          "horse_name": "メイプルギャング",
+          "predicted_score": -0.17484013580912477,
+          "odds": 13.7,
+          "popularity": 5
+        },
+        {
+          "rank": 7,
+          "umaban": 8,
+          "horse_name": "シュークリーム",
+          "predicted_score": -0.3800097655223664,
+          "odds": 22.3,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 3,
+          "horse_name": "ウェイヨー",
+          "predicted_score": -0.38206190079191926,
+          "odds": 25.2,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 7,
+          "horse_name": "ジーティートゥルー",
+          "predicted_score": -0.4526549877039258,
+          "odds": 35.3,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 2,
+          "horse_name": "ブリングライト",
+          "predicted_score": -0.538964956146554,
+          "odds": 41.0,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 1,
+          "horse_name": "バンダムソレール",
+          "predicted_score": -0.5944862601427693,
+          "odds": 48.2,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 9,
+          "horse_name": "シャインミラカナ",
+          "predicted_score": -0.7002704513893521,
+          "odds": 96.9,
+          "popularity": 12
+        }
+      ]
+    },
+    {
+      "race_id": "202607040407",
+      "race_name": "３歳以上１勝クラス",
+      "venue": "中京",
+      "race_num": 7,
+      "post_time": "13:00",
+      "race_class": "1勝クラス",
+      "course_type": "ダート",
+      "distance_m": 1800,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 2,
+          "horse_name": "ゼルダ",
+          "predicted_score": 0.28687379203244945,
+          "odds": 3.0,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 5,
+          "horse_name": "スターエンブレム",
+          "predicted_score": 0.26157178460324465,
+          "odds": 4.0,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 10,
+          "horse_name": "ルシタニア",
+          "predicted_score": 0.15936392132926364,
+          "odds": 4.7,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 9,
+          "horse_name": "エタンセル",
+          "predicted_score": -0.04368505512981462,
+          "odds": 11.2,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 7,
+          "horse_name": "ムーランオランジュ",
+          "predicted_score": -0.12441337371844005,
+          "odds": 12.5,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 8,
+          "horse_name": "タイセイレグノ",
+          "predicted_score": -0.16271135370571568,
+          "odds": 14.3,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 3,
+          "horse_name": "オーシャンステラ",
+          "predicted_score": -0.1789842459749462,
+          "odds": 14.7,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 11,
+          "horse_name": "ココデイック",
+          "predicted_score": -0.23746954622440394,
+          "odds": 16.7,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 4,
+          "horse_name": "ソルインフィニティ",
+          "predicted_score": -0.33005973215171663,
+          "odds": 20.7,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 1,
+          "horse_name": "ヒサエノオモカゲ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 53.5,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 6,
+          "horse_name": "ケンフィールド",
+          "predicted_score": -0.6186307043281037,
+          "odds": 62.1,
+          "popularity": 11
+        }
+      ]
+    },
+    {
+      "race_id": "202607040408",
+      "race_name": "３歳以上１勝クラス",
+      "venue": "中京",
       "race_num": 8,
       "post_time": "13:30",
+      "race_class": "1勝クラス",
+      "course_type": "芝",
+      "distance_m": 2200,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 8,
+          "horse_name": "ロザーンジュ",
+          "predicted_score": 0.39850610035245415,
+          "odds": 2.6,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 14,
+          "horse_name": "オーサムユニバンス",
+          "predicted_score": 0.21363866930155279,
+          "odds": 4.0,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 12,
+          "horse_name": "ダノンアトラス",
+          "predicted_score": 0.06508041885310119,
+          "odds": 7.8,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 2,
+          "horse_name": "エバーシャンティ",
+          "predicted_score": -0.034744770987104656,
+          "odds": 11.0,
+          "popularity": 5
+        },
+        {
+          "rank": 5,
+          "umaban": 10,
+          "horse_name": "アスクブームキセキ",
+          "predicted_score": -0.07604741067066663,
+          "odds": 10.1,
+          "popularity": 4
+        },
+        {
+          "rank": 6,
+          "umaban": 6,
+          "horse_name": "カリドーラ",
+          "predicted_score": -0.36897744238479885,
+          "odds": 25.9,
+          "popularity": 7
+        },
+        {
+          "rank": 7,
+          "umaban": 4,
+          "horse_name": "マイネルリーヒム",
+          "predicted_score": -0.3750813312207391,
+          "odds": 23.7,
+          "popularity": 6
+        },
+        {
+          "rank": 8,
+          "umaban": 15,
+          "horse_name": "タイキジパング",
+          "predicted_score": -0.3750813312207391,
+          "odds": 30.5,
+          "popularity": 9
+        },
+        {
+          "rank": 9,
+          "umaban": 16,
+          "horse_name": "マイネルビスマルク",
+          "predicted_score": -0.37526470517535815,
+          "odds": 29.7,
+          "popularity": 8
+        },
+        {
+          "rank": 10,
+          "umaban": 3,
+          "horse_name": "ベストブラザーズ",
+          "predicted_score": -0.37558328405678126,
+          "odds": 30.7,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 9,
+          "horse_name": "インフィオラータ",
+          "predicted_score": -0.4342290264901094,
+          "odds": 33.9,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 7,
+          "horse_name": "レットミーテイク",
+          "predicted_score": -0.537709463247155,
+          "odds": 41.0,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 18,
+          "horse_name": "ウインヘリオドール",
+          "predicted_score": -0.6186307043281037,
+          "odds": 57.7,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 1,
+          "horse_name": "シャリキモン",
+          "predicted_score": -0.664855280033905,
+          "odds": 72.1,
+          "popularity": 15
+        },
+        {
+          "rank": 15,
+          "umaban": 11,
+          "horse_name": "クリスタルドレス",
+          "predicted_score": -0.666700943801813,
+          "odds": 70.4,
+          "popularity": 14
+        },
+        {
+          "rank": 16,
+          "umaban": 5,
+          "horse_name": "レイアン",
+          "predicted_score": -0.8194195345105473,
+          "odds": 125.4,
+          "popularity": 17
+        },
+        {
+          "rank": 17,
+          "umaban": 17,
+          "horse_name": "フクチャンブラック",
+          "predicted_score": -0.8194195345105473,
+          "odds": 123.3,
+          "popularity": 16
+        },
+        {
+          "rank": 18,
+          "umaban": 13,
+          "horse_name": "ハートチャン",
+          "predicted_score": -0.8380263924820178,
+          "odds": 228.2,
+          "popularity": 18
+        }
+      ]
+    },
+    {
+      "race_id": "202607040409",
+      "race_name": "西尾特別(1勝クラス)",
+      "venue": "中京",
+      "race_num": 9,
+      "post_time": "14:00",
+      "race_class": null,
+      "course_type": "芝",
+      "distance_m": 2000,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 2,
+          "horse_name": "ダイチノナポリ",
+          "predicted_score": 0.27508909636262563,
+          "odds": 3.0,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 9,
+          "horse_name": "バースデイフライト",
+          "predicted_score": 0.07399682726651081,
+          "odds": 6.0,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 3,
+          "horse_name": "サッポロイクコ",
+          "predicted_score": -0.014733644357700271,
+          "odds": 8.2,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 4,
+          "horse_name": "エイシンウィスパー",
+          "predicted_score": -0.03280605863621855,
+          "odds": 9.6,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 11,
+          "horse_name": "カトマンズゴールド",
+          "predicted_score": -0.15732481802071102,
+          "odds": 13.2,
+          "popularity": 6
+        },
+        {
+          "rank": 6,
+          "umaban": 1,
+          "horse_name": "オリーボーレン",
+          "predicted_score": -0.1609169398971426,
+          "odds": 14.5,
+          "popularity": 8
+        },
+        {
+          "rank": 7,
+          "umaban": 5,
+          "horse_name": "ウィンターガーデン",
+          "predicted_score": -0.17484013580912477,
+          "odds": 14.0,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 7,
+          "horse_name": "サトノレクタス",
+          "predicted_score": -0.17966622149065034,
+          "odds": 13.0,
+          "popularity": 5
+        },
+        {
+          "rank": 9,
+          "umaban": 8,
+          "horse_name": "エイカイコバチ",
+          "predicted_score": -0.2927150686003783,
+          "odds": 20.1,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 13,
+          "horse_name": "ストロベリーツリー",
+          "predicted_score": -0.36897744238479885,
+          "odds": 24.7,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 12,
+          "horse_name": "ムーンストラック",
+          "predicted_score": -0.3710295776543517,
+          "odds": 30.2,
+          "popularity": 12
+        },
+        {
+          "rank": 12,
+          "umaban": 10,
+          "horse_name": "ノーザンタイタン",
+          "predicted_score": -0.3800097655223664,
+          "odds": 25.0,
+          "popularity": 11
+        },
+        {
+          "rank": 13,
+          "umaban": 15,
+          "horse_name": "リトルスカーレット",
+          "predicted_score": -0.5605706796979564,
+          "odds": 45.0,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 6,
+          "horse_name": "ゼータレティクル",
+          "predicted_score": -0.5944862601427693,
+          "odds": 49.5,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 16,
+          "horse_name": "ワダツミ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 63.0,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 14,
+          "horse_name": "インテンスゲイズ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 133.0,
+          "popularity": 16
+        },
+        {
+          "rank": 17,
+          "umaban": 17,
+          "horse_name": "サウンドファミリエ",
+          "predicted_score": -0.8363682759516758,
+          "odds": 175.3,
+          "popularity": 17
+        }
+      ]
+    },
+    {
+      "race_id": "202607040410",
+      "race_name": "犬山特別(2勝クラス)",
+      "venue": "中京",
+      "race_num": 10,
+      "post_time": "14:35",
+      "race_class": null,
+      "course_type": "ダート",
+      "distance_m": 1800,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 10,
+          "horse_name": "サンライズバレット",
+          "predicted_score": 0.2738957786014136,
+          "odds": 3.4,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 7,
+          "horse_name": "ルーナディサングエ",
+          "predicted_score": 0.24255953917648182,
+          "odds": 4.8,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 13,
+          "horse_name": "アトモス",
+          "predicted_score": 0.15966693901142828,
+          "odds": 5.2,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 6,
+          "horse_name": "ソウルアンドジャズ",
+          "predicted_score": -0.11814103105665058,
+          "odds": 11.5,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 9,
+          "horse_name": "マシン",
+          "predicted_score": -0.15249873233918546,
+          "odds": 13.9,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 5,
+          "horse_name": "リヒトミューレ",
+          "predicted_score": -0.1789842459749462,
+          "odds": 16.0,
+          "popularity": 7
+        },
+        {
+          "rank": 7,
+          "umaban": 3,
+          "horse_name": "オオツカ",
+          "predicted_score": -0.19374576028667148,
+          "odds": 14.8,
+          "popularity": 6
+        },
+        {
+          "rank": 8,
+          "umaban": 2,
+          "horse_name": "ホウオウストライク",
+          "predicted_score": -0.2515587929589641,
+          "odds": 17.6,
+          "popularity": 9
+        },
+        {
+          "rank": 9,
+          "umaban": 4,
+          "horse_name": "リアライズオーラム",
+          "predicted_score": -0.2515587929589641,
+          "odds": 17.4,
+          "popularity": 8
+        },
+        {
+          "rank": 10,
+          "umaban": 12,
+          "horse_name": "テーオーライマン",
+          "predicted_score": -0.368284135604178,
+          "odds": 28.1,
+          "popularity": 12
+        },
+        {
+          "rank": 11,
+          "umaban": 11,
+          "horse_name": "ヴァイヴァーイ",
+          "predicted_score": -0.3732125699058053,
+          "odds": 23.9,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 1,
+          "horse_name": "トゥーザムーン",
+          "predicted_score": -0.37801014722553183,
+          "odds": 23.0,
+          "popularity": 10
+        },
+        {
+          "rank": 13,
+          "umaban": 8,
+          "horse_name": "スカイビート",
+          "predicted_score": -0.7002704513893521,
+          "odds": 101.5,
+          "popularity": 14
+        },
+        {
+          "rank": 14,
+          "umaban": 14,
+          "horse_name": "ローゾフィア",
+          "predicted_score": -0.7002704513893521,
+          "odds": 76.5,
+          "popularity": 13
+        },
+        {
+          "rank": 15,
+          "umaban": 15,
+          "horse_name": "メイケイロゼッタ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 140.0,
+          "popularity": 15
+        }
+      ]
+    },
+    {
+      "race_id": "202607040411",
+      "race_name": "知立Ｓ(3勝クラス)",
+      "venue": "中京",
+      "race_num": 11,
+      "post_time": "15:10",
+      "race_class": null,
+      "course_type": "芝",
+      "distance_m": 1200,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 8,
+          "horse_name": "ノクナレア",
+          "predicted_score": 0.2785130765403552,
+          "odds": 4.0,
+          "popularity": 2
+        },
+        {
+          "rank": 2,
+          "umaban": 9,
+          "horse_name": "メルトユアハート",
+          "predicted_score": 0.27702657233978956,
+          "odds": 3.8,
+          "popularity": 1
+        },
+        {
+          "rank": 3,
+          "umaban": 11,
+          "horse_name": "ヴェサリウス",
+          "predicted_score": 0.06264568577989978,
+          "odds": 6.6,
+          "popularity": 4
+        },
+        {
+          "rank": 4,
+          "umaban": 10,
+          "horse_name": "エイプリルインパリ",
+          "predicted_score": 0.06264568577989978,
+          "odds": 7.1,
+          "popularity": 5
+        },
+        {
+          "rank": 5,
+          "umaban": 3,
+          "horse_name": "メイショウピース",
+          "predicted_score": 0.047174699284840575,
+          "odds": 6.2,
+          "popularity": 3
+        },
+        {
+          "rank": 6,
+          "umaban": 5,
+          "horse_name": "カウンターセブン",
+          "predicted_score": -0.15732481802071102,
+          "odds": 13.7,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 7,
+          "horse_name": "クロナ",
+          "predicted_score": -0.24339774847895695,
+          "odds": 17.9,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 2,
+          "horse_name": "トールキン",
+          "predicted_score": -0.37801014722553183,
+          "odds": 25.9,
+          "popularity": 9
+        },
+        {
+          "rank": 9,
+          "umaban": 6,
+          "horse_name": "エイムフォーエース",
+          "predicted_score": -0.3792100889008213,
+          "odds": 22.6,
+          "popularity": 8
+        },
+        {
+          "rank": 10,
+          "umaban": 1,
+          "horse_name": "ルミノメテオール",
+          "predicted_score": -0.38536011429494965,
+          "odds": 29.0,
+          "popularity": 11
+        },
+        {
+          "rank": 11,
+          "umaban": 4,
+          "horse_name": "コスモアディラート",
+          "predicted_score": -0.3873058797235782,
+          "odds": 28.5,
+          "popularity": 10
+        }
+      ]
+    },
+    {
+      "race_id": "202607040412",
+      "race_name": "３歳以上１勝クラス",
+      "venue": "中京",
+      "race_num": 12,
+      "post_time": "16:00",
+      "race_class": "1勝クラス",
+      "course_type": "芝",
+      "distance_m": 1600,
+      "direction": "左",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 15,
+          "horse_name": "コレオシークエンス",
+          "predicted_score": 0.5699696316416023,
+          "odds": 2.3,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 1,
+          "horse_name": "ショウナンマルチ",
+          "predicted_score": 0.1877114641873534,
+          "odds": 5.2,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 5,
+          "horse_name": "ペカリーナ",
+          "predicted_score": -0.026435041194848182,
+          "odds": 9.7,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 6,
+          "horse_name": "ショウナンダイン",
+          "predicted_score": -0.11177001361528022,
+          "odds": 11.4,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 8,
+          "horse_name": "アルディスティーノ",
+          "predicted_score": -0.11440173028660822,
+          "odds": 12.7,
+          "popularity": 6
+        },
+        {
+          "rank": 6,
+          "umaban": 11,
+          "horse_name": "イーブンパー",
+          "predicted_score": -0.1432642074176521,
+          "odds": 12.1,
+          "popularity": 5
+        },
+        {
+          "rank": 7,
+          "umaban": 3,
+          "horse_name": "スリラーナイト",
+          "predicted_score": -0.15249873233918546,
+          "odds": 13.2,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 2,
+          "horse_name": "ホワイトオーキッド",
+          "predicted_score": -0.2949376938804893,
+          "odds": 19.3,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 13,
+          "horse_name": "フジサン",
+          "predicted_score": -0.430930812987079,
+          "odds": 32.9,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 10,
+          "horse_name": "コスモレッド",
+          "predicted_score": -0.5113881220591745,
+          "odds": 37.9,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 14,
+          "horse_name": "バム",
+          "predicted_score": -0.5605706796979564,
+          "odds": 46.1,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 9,
+          "horse_name": "ゴーゴータカシ",
+          "predicted_score": -0.5944862601427693,
+          "odds": 50.3,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 7,
+          "horse_name": "オタルグリーン",
+          "predicted_score": -0.6186307043281037,
+          "odds": 60.7,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 4,
+          "horse_name": "エナジーショット",
+          "predicted_score": -0.6984247876214441,
+          "odds": 101.4,
+          "popularity": 15
+        },
+        {
+          "rank": 15,
+          "umaban": 12,
+          "horse_name": "フェーダーローター",
+          "predicted_score": -0.7002704513893521,
+          "odds": 98.7,
+          "popularity": 14
+        }
+      ]
+    },
+    {
+      "race_id": "202609050401",
+      "race_name": "２歳未勝利",
+      "venue": "阪神",
+      "race_num": 1,
+      "post_time": "10:00",
+      "race_class": "未勝利",
+      "course_type": "ダート",
+      "distance_m": 1400,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 1,
+          "horse_name": "メイショウアンブル",
+          "predicted_score": 0.4529374470134961,
+          "odds": 2.4,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 10,
+          "horse_name": "ドミナント",
+          "predicted_score": 0.21939339991224274,
+          "odds": 3.5,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 7,
+          "horse_name": "アンジュエール",
+          "predicted_score": 0.06619368841039709,
+          "odds": 7.4,
+          "popularity": 4
+        },
+        {
+          "rank": 4,
+          "umaban": 3,
+          "horse_name": "フラジオレット",
+          "predicted_score": 0.061576443347515254,
+          "odds": 7.0,
+          "popularity": 3
+        },
+        {
+          "rank": 5,
+          "umaban": 8,
+          "horse_name": "オンアロール",
+          "predicted_score": 0.011826958636502108,
+          "odds": 8.8,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 4,
+          "horse_name": "キミチャン",
+          "predicted_score": -0.2627482673331692,
+          "odds": 18.5,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 6,
+          "horse_name": "クインズローマ",
+          "predicted_score": -0.3730291959511863,
+          "odds": 26.6,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 2,
+          "horse_name": "タマモウララカ",
+          "predicted_score": -0.511464235543191,
+          "odds": 37.1,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 5,
+          "horse_name": "ルーディン",
+          "predicted_score": -0.5944862601427693,
+          "odds": 49.1,
+          "popularity": 10
+        },
+        {
+          "rank": 10,
+          "umaban": 9,
+          "horse_name": "フライトレディ",
+          "predicted_score": -0.5944862601427693,
+          "odds": 48.6,
+          "popularity": 9
+        },
+        {
+          "rank": 11,
+          "umaban": 11,
+          "horse_name": "バンブトンウーノ",
+          "predicted_score": -0.6984247876214441,
+          "odds": 114.3,
+          "popularity": 11
+        }
+      ]
+    },
+    {
+      "race_id": "202609050402",
+      "race_name": "２歳未勝利",
+      "venue": "阪神",
+      "race_num": 2,
+      "post_time": "10:30",
+      "race_class": "未勝利",
+      "course_type": "ダート",
+      "distance_m": 1800,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 3,
+          "horse_name": "ブルーコメット",
+          "predicted_score": 0.2818333477252842,
+          "odds": 3.5,
+          "popularity": 2
+        },
+        {
+          "rank": 2,
+          "umaban": 6,
+          "horse_name": "ノーマンデー",
+          "predicted_score": 0.27973781938614123,
+          "odds": 3.0,
+          "popularity": 1
+        },
+        {
+          "rank": 3,
+          "umaban": 7,
+          "horse_name": "ボーオーブ",
+          "predicted_score": 0.17222327961976797,
+          "odds": 3.8,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 10,
+          "horse_name": "パンプルネル",
+          "predicted_score": 0.08801727867992547,
+          "odds": 6.1,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 8,
+          "horse_name": "ジェリーロラム",
+          "predicted_score": -0.2755831454353456,
+          "odds": 18.0,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 5,
+          "horse_name": "サンライズテンカ",
+          "predicted_score": -0.37726432347219274,
+          "odds": 27.2,
+          "popularity": 8
+        },
+        {
+          "rank": 7,
+          "umaban": 1,
+          "horse_name": "オミゴト",
+          "predicted_score": -0.38206190079191926,
+          "odds": 24.3,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 2,
+          "horse_name": "ミラクルバローズ",
+          "predicted_score": -0.3840076662205478,
+          "odds": 24.1,
+          "popularity": 6
+        },
+        {
+          "rank": 9,
+          "umaban": 9,
+          "horse_name": "チャンピオンリング",
+          "predicted_score": -0.538964956146554,
+          "odds": 41.5,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 4,
+          "horse_name": "レイセツ",
+          "predicted_score": -0.666700943801813,
+          "odds": 69.3,
+          "popularity": 10
+        }
+      ]
+    },
+    {
+      "race_id": "202609050403",
+      "race_name": "２歳未勝利",
+      "venue": "阪神",
+      "race_num": 3,
+      "post_time": "11:00",
+      "race_class": "未勝利",
+      "course_type": "ダート",
+      "distance_m": 1400,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 7,
+          "horse_name": "モンテカルロ",
+          "predicted_score": 0.5433115513567112,
+          "odds": 2.0,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 6,
+          "horse_name": "ユイノキャッツアイ",
+          "predicted_score": 0.08488510909482602,
+          "odds": 5.9,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 9,
+          "horse_name": "ミルトサクセス",
+          "predicted_score": 0.07588974428809024,
+          "odds": 7.6,
+          "popularity": 4
+        },
+        {
+          "rank": 4,
+          "umaban": 3,
+          "horse_name": "サンダージョー",
+          "predicted_score": 0.05935287120357619,
+          "odds": 7.5,
+          "popularity": 3
+        },
+        {
+          "rank": 5,
+          "umaban": 5,
+          "horse_name": "ダディーズレガリア",
+          "predicted_score": -0.08120133823828166,
+          "odds": 10.8,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 11,
+          "horse_name": "プッシュバーン",
+          "predicted_score": -0.2668000208995566,
+          "odds": 18.7,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 13,
+          "horse_name": "ウブラヴ",
+          "predicted_score": -0.37726432347219274,
+          "odds": 22.2,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 14,
+          "horse_name": "ドウケシ",
+          "predicted_score": -0.4383880405270993,
+          "odds": 34.8,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 12,
+          "horse_name": "ウィザードシチー",
+          "predicted_score": -0.5044075524879944,
+          "odds": 37.3,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 1,
+          "horse_name": "ウィリーウィリー",
+          "predicted_score": -0.511464235543191,
+          "odds": 38.8,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 10,
+          "horse_name": "ショウサンキング",
+          "predicted_score": -0.5944862601427693,
+          "odds": 49.7,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 8,
+          "horse_name": "エッセンシャルサン",
+          "predicted_score": -0.5944862601427693,
+          "odds": 51.8,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 4,
+          "horse_name": "ノヴァカーラ",
+          "predicted_score": -0.7002704513893521,
+          "odds": 86.0,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 2,
+          "horse_name": "キタノディレク",
+          "predicted_score": -0.8380263924820178,
+          "odds": 211.5,
+          "popularity": 14
+        }
+      ]
+    },
+    {
+      "race_id": "202609050404",
+      "race_name": "２歳未勝利",
+      "venue": "阪神",
+      "race_num": 4,
+      "post_time": "11:30",
+      "race_class": "未勝利",
+      "course_type": "芝",
+      "distance_m": 2000,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 11,
+          "horse_name": "ダノンデスティニー",
+          "predicted_score": 0.47343329936163475,
+          "odds": 2.3,
+          "popularity": 2
+        },
+        {
+          "rank": 2,
+          "umaban": 2,
+          "horse_name": "ノイエルング",
+          "predicted_score": 0.34718356310772364,
+          "odds": 2.1,
+          "popularity": 1
+        },
+        {
+          "rank": 3,
+          "umaban": 6,
+          "horse_name": "ヒロノリホープ",
+          "predicted_score": -0.08595731957283283,
+          "odds": 9.9,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 1,
+          "horse_name": "ウンメイ",
+          "predicted_score": -0.17545908618126893,
+          "odds": 12.9,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 8,
+          "horse_name": "ブブカ",
+          "predicted_score": -0.1824386235353133,
+          "odds": 14.6,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 7,
+          "horse_name": "マサノブルスカイ",
+          "predicted_score": -0.5044836659720109,
+          "odds": 40.0,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 3,
+          "horse_name": "ノブチャン",
+          "predicted_score": -0.6186307043281037,
+          "odds": 57.7,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 9,
+          "horse_name": "ツェアシュテーラー",
+          "predicted_score": -0.7002704513893521,
+          "odds": 108.3,
+          "popularity": 9
+        },
+        {
+          "rank": 9,
+          "umaban": 10,
+          "horse_name": "ノトコンゴウ",
+          "predicted_score": -0.7002704513893521,
+          "odds": 84.3,
+          "popularity": 8
+        },
+        {
+          "rank": 10,
+          "umaban": 5,
+          "horse_name": "メイプルルビー",
+          "predicted_score": -0.7873781845614596,
+          "odds": 120.9,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 4,
+          "horse_name": "サチノリボーン",
+          "predicted_score": -0.8194195345105473,
+          "odds": 147.5,
+          "popularity": 11
+        }
+      ]
+    },
+    {
+      "race_id": "202609050405",
+      "race_name": "２歳新馬",
+      "venue": "阪神",
+      "race_num": 5,
+      "post_time": "12:20",
+      "race_class": "新馬",
+      "course_type": "芝",
+      "distance_m": 1800,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 3,
+          "horse_name": "エルヴォヤージュ",
+          "predicted_score": 0.34907306747143174,
+          "odds": 2.9,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 10,
+          "horse_name": "ライオンダンシャク",
+          "predicted_score": 0.24856639691846158,
+          "odds": 5.2,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 7,
+          "horse_name": "ラストハピ",
+          "predicted_score": 0.010543930641634622,
+          "odds": 6.5,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 5,
+          "horse_name": "レッドパセオ",
+          "predicted_score": -0.05394397231867432,
+          "odds": 8.5,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 2,
+          "horse_name": "グンフィエズル",
+          "predicted_score": -0.06543265590563441,
+          "odds": 8.8,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 4,
+          "horse_name": "ジョーシュタルク",
+          "predicted_score": -0.11832437143699466,
+          "odds": 10.5,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 11,
+          "horse_name": "ジュディスクイーン",
+          "predicted_score": -0.17477253209448773,
+          "odds": 12.2,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 9,
+          "horse_name": "ジャンフラッグ",
+          "predicted_score": -0.3252621548319901,
+          "odds": 20.8,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 6,
+          "horse_name": "フラムルージュ",
+          "predicted_score": -0.32731429010154295,
+          "odds": 21.0,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 1,
+          "horse_name": "ユウジョウノアカシ",
+          "predicted_score": -0.38206190079191926,
+          "odds": 26.2,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 8,
+          "horse_name": "ピーターバローズ",
+          "predicted_score": -0.5944862601427693,
+          "odds": 50.9,
+          "popularity": 11
+        }
+      ]
+    },
+    {
+      "race_id": "202609050406",
+      "race_name": "２歳新馬",
+      "venue": "阪神",
+      "race_num": 6,
+      "post_time": "12:50",
+      "race_class": "新馬",
+      "course_type": "ダート",
+      "distance_m": 1800,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 7,
+          "horse_name": "パンジャベリー",
+          "predicted_score": 0.26892762728672304,
+          "odds": 4.1,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 2,
+          "horse_name": "ベアビッグバン",
+          "predicted_score": 0.04274991155679248,
+          "odds": 5.8,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 4,
+          "horse_name": "マルスブリッジ",
+          "predicted_score": 0.03750699188814005,
+          "odds": 5.8,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 1,
+          "horse_name": "タマモマジェスティ",
+          "predicted_score": -0.0016349610432342798,
+          "odds": 7.6,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 5,
+          "horse_name": "パルクデュレーヴ",
+          "predicted_score": -0.06898640436333972,
+          "odds": 8.7,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 10,
+          "horse_name": "タガノコイゴコロ",
+          "predicted_score": -0.08727986169373725,
+          "odds": 8.9,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 8,
+          "horse_name": "マテンロウモエ",
+          "predicted_score": -0.12187811989469996,
+          "odds": 10.3,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 9,
+          "horse_name": "イグニスノビリス",
+          "predicted_score": -0.12187811989469996,
+          "odds": 11.3,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 6,
+          "horse_name": "ピエナサーティワン",
+          "predicted_score": -0.15157393720990853,
+          "odds": 12.1,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 3,
+          "horse_name": "ホウオウマンガン",
+          "predicted_score": -0.44246508896068865,
+          "odds": 33.0,
+          "popularity": 10
+        }
+      ]
+    },
+    {
+      "race_id": "202609050407",
+      "race_name": "３歳以上１勝クラス",
+      "venue": "阪神",
+      "race_num": 7,
+      "post_time": "13:20",
+      "race_class": "1勝クラス",
+      "course_type": "芝",
+      "distance_m": 1600,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 2,
+          "horse_name": "シャンパンライフ",
+          "predicted_score": 0.23897044464995731,
+          "odds": 4.2,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 7,
+          "horse_name": "ペイジャー",
+          "predicted_score": 0.20079811550639615,
+          "odds": 4.2,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 12,
+          "horse_name": "ロードレジェロ",
+          "predicted_score": 0.15048647490608769,
+          "odds": 4.4,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 13,
+          "horse_name": "エイズルブルーム",
+          "predicted_score": 0.09305438612015968,
+          "odds": 6.5,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 5,
+          "horse_name": "コスモグローリー",
+          "predicted_score": -0.06773768087841016,
+          "odds": 10.2,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 16,
+          "horse_name": "ムーンライトラガー",
+          "predicted_score": -0.17941564070798957,
+          "odds": 13.6,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 6,
+          "horse_name": "ベルサンローラン",
+          "predicted_score": -0.23679383131977216,
+          "odds": 17.5,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 17,
+          "horse_name": "パラディオン",
+          "predicted_score": -0.3280075968821638,
+          "odds": 21.1,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 10,
+          "horse_name": "ミルトベスト",
+          "predicted_score": -0.540531105269172,
+          "odds": 42.6,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 9,
+          "horse_name": "ゴールドブレス",
+          "predicted_score": -0.5944862601427693,
+          "odds": 48.0,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 14,
+          "horse_name": "レイワノキセキ",
+          "predicted_score": -0.6074589815797233,
+          "odds": 52.8,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 1,
+          "horse_name": "フレイムスター",
+          "predicted_score": -0.6186307043281037,
+          "odds": 63.5,
+          "popularity": 13
+        },
+        {
+          "rank": 13,
+          "umaban": 11,
+          "horse_name": "コスモクラシック",
+          "predicted_score": -0.6186307043281037,
+          "odds": 59.4,
+          "popularity": 12
+        },
+        {
+          "rank": 14,
+          "umaban": 3,
+          "horse_name": "ドラリズム",
+          "predicted_score": -0.8194195345105473,
+          "odds": 163.6,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 15,
+          "horse_name": "マサハヤモーブ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 167.2,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 4,
+          "horse_name": "アームアンフルール",
+          "predicted_score": -0.8363682759516758,
+          "odds": 205.0,
+          "popularity": 16
+        },
+        {
+          "rank": 17,
+          "umaban": 8,
+          "horse_name": "ジーティーシップ",
+          "predicted_score": -0.8380263924820178,
+          "odds": 216.1,
+          "popularity": 17
+        }
+      ]
+    },
+    {
+      "race_id": "202609050408",
+      "race_name": "３歳以上２勝クラス",
+      "venue": "阪神",
+      "race_num": 8,
+      "post_time": "13:50",
       "race_class": "2勝クラス",
+      "course_type": "ダート",
+      "distance_m": 1200,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 13,
+          "horse_name": "ゼロヴィジビリティ",
+          "predicted_score": 0.5541619808307058,
+          "odds": 2.3,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 3,
+          "horse_name": "オプティモ",
+          "predicted_score": 0.21901434890043903,
+          "odds": 4.9,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 14,
+          "horse_name": "ミライテーラー",
+          "predicted_score": -0.07018332927394476,
+          "odds": 11.3,
+          "popularity": 5
+        },
+        {
+          "rank": 4,
+          "umaban": 15,
+          "horse_name": "ダノンステート",
+          "predicted_score": -0.07258041456719529,
+          "odds": 9.7,
+          "popularity": 3
+        },
+        {
+          "rank": 5,
+          "umaban": 2,
+          "horse_name": "ゴールドアーチ",
+          "predicted_score": -0.08603509801907525,
+          "odds": 11.2,
+          "popularity": 4
+        },
+        {
+          "rank": 6,
+          "umaban": 9,
+          "horse_name": "フェアリーライズ",
+          "predicted_score": -0.1812791644087251,
+          "odds": 15.5,
+          "popularity": 7
+        },
+        {
+          "rank": 7,
+          "umaban": 8,
+          "horse_name": "レッドレベンディス",
+          "predicted_score": -0.1812791644087251,
+          "odds": 15.6,
+          "popularity": 8
+        },
+        {
+          "rank": 8,
+          "umaban": 5,
+          "horse_name": "ゼファーテソーロ",
+          "predicted_score": -0.19406139630307642,
+          "odds": 15.4,
+          "popularity": 6
+        },
+        {
+          "rank": 9,
+          "umaban": 12,
+          "horse_name": "マキシマムビスタ",
+          "predicted_score": -0.38206190079191926,
+          "odds": 24.0,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 11,
+          "horse_name": "ペルセポネ",
+          "predicted_score": -0.5044075524879944,
+          "odds": 38.1,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 16,
+          "horse_name": "ヴェントインコーダ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 62.1,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 7,
+          "horse_name": "エスカレイト",
+          "predicted_score": -0.664855280033905,
+          "odds": 73.1,
+          "popularity": 13
+        },
+        {
+          "rank": 13,
+          "umaban": 6,
+          "horse_name": "ナムラモモ",
+          "predicted_score": -0.666700943801813,
+          "odds": 71.4,
+          "popularity": 12
+        },
+        {
+          "rank": 14,
+          "umaban": 4,
+          "horse_name": "オコタンペ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 136.6,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 1,
+          "horse_name": "ショウナンラリー",
+          "predicted_score": -0.8194195345105473,
+          "odds": 138.7,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 10,
+          "horse_name": "キングクー",
+          "predicted_score": -0.8515180434057198,
+          "odds": 344.1,
+          "popularity": 16
+        }
+      ]
+    },
+    {
+      "race_id": "202609050409",
+      "race_name": "オリオンＳ(3勝クラス)",
+      "venue": "阪神",
+      "race_num": 9,
+      "post_time": "14:20",
+      "race_class": null,
       "course_type": "芝",
       "distance_m": 2200,
       "direction": "右",
@@ -2319,116 +3954,354 @@
       "predictions": [
         {
           "rank": 1,
-          "umaban": 12,
-          "horse_name": "フウセン",
-          "predicted_score": 0.3861308806718978,
-          "odds": 2.8,
+          "umaban": 6,
+          "horse_name": "ブラックオリンピア",
+          "predicted_score": 0.6875247190294436,
+          "odds": 1.7,
           "popularity": 1
         },
         {
           "rank": 2,
-          "umaban": 7,
-          "horse_name": "ブレナヴォン",
-          "predicted_score": 0.20721039616034054,
-          "odds": 4.8,
+          "umaban": 1,
+          "horse_name": "チェルヴァーラ",
+          "predicted_score": 0.4114373987852127,
+          "odds": 2.4,
           "popularity": 2
         },
         {
           "rank": 3,
-          "umaban": 9,
-          "horse_name": "サトノアグード",
-          "predicted_score": 0.09814533915353829,
-          "odds": 6.1,
+          "umaban": 4,
+          "horse_name": "サトノソティラス",
+          "predicted_score": 0.050312877279219036,
+          "odds": 7.5,
           "popularity": 3
         },
         {
           "rank": 4,
-          "umaban": 1,
-          "horse_name": "プレスバーン",
-          "predicted_score": -0.044703481217427295,
-          "odds": 9.1,
+          "umaban": 9,
+          "horse_name": "サダムオプシス",
+          "predicted_score": -0.24339774847895695,
+          "odds": 17.9,
           "popularity": 4
         },
         {
           "rank": 5,
-          "umaban": 8,
-          "horse_name": "レッドヴァリアート",
-          "predicted_score": -0.11814103105665058,
-          "odds": 11.4,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 13,
-          "horse_name": "ニホンピロロジャー",
-          "predicted_score": -0.17797917720509962,
-          "odds": 14.2,
+          "umaban": 5,
+          "horse_name": "カエルム",
+          "predicted_score": -0.6186307043281037,
+          "odds": 61.2,
           "popularity": 6
         },
         {
+          "rank": 6,
+          "umaban": 8,
+          "horse_name": "ボンドロア",
+          "predicted_score": -0.6186307043281037,
+          "odds": 58.3,
+          "popularity": 5
+        },
+        {
           "rank": 7,
-          "umaban": 6,
-          "horse_name": "アオイタケル",
-          "predicted_score": -0.19857184596819702,
-          "odds": 15.6,
-          "popularity": 7
+          "umaban": 2,
+          "horse_name": "ショウナンサムデイ",
+          "predicted_score": -0.6984247876214441,
+          "odds": 97.9,
+          "popularity": 8
         },
         {
           "rank": 8,
-          "umaban": 2,
-          "horse_name": "シホノペルフェット",
-          "predicted_score": -0.23908874975355104,
-          "odds": 16.8,
-          "popularity": 8
+          "umaban": 7,
+          "horse_name": "ピンクジン",
+          "predicted_score": -0.7002704513893521,
+          "odds": 92.8,
+          "popularity": 7
         },
         {
           "rank": 9,
           "umaban": 3,
-          "horse_name": "ハルフロンティア",
-          "predicted_score": -0.33005973215171663,
-          "odds": 20.7,
+          "horse_name": "キントリヒ",
+          "predicted_score": -0.8363682759516758,
+          "odds": 192.9,
           "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 5,
-          "horse_name": "ビップヴォルフ",
-          "predicted_score": -0.37558328405678126,
-          "odds": 27.8,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 10,
-          "horse_name": "ランツフート",
-          "predicted_score": -0.5944862601427693,
-          "odds": 47.9,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 4,
-          "horse_name": "コリカンチャ",
-          "predicted_score": -0.6186307043281037,
-          "odds": 59.1,
-          "popularity": 12
-        },
-        {
-          "rank": 13,
-          "umaban": 11,
-          "horse_name": "ショウナンハウル",
-          "predicted_score": -0.666700943801813,
-          "odds": 70.0,
-          "popularity": 13
         }
       ]
     },
     {
-      "race_id": "202608050809",
-      "race_name": "白菊賞(1勝クラス)",
-      "venue": "京都",
-      "race_num": 9,
-      "post_time": "14:05",
+      "race_id": "202609050410",
+      "race_name": "灘Ｓ(3勝クラス)",
+      "venue": "阪神",
+      "race_num": 10,
+      "post_time": "15:00",
+      "race_class": null,
+      "course_type": "ダート",
+      "distance_m": 2000,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 5,
+          "horse_name": "システマソラー",
+          "predicted_score": 0.6787523960125854,
+          "odds": 1.9,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 4,
+          "horse_name": "ダンツシタン",
+          "predicted_score": 0.0331695895807757,
+          "odds": 7.3,
+          "popularity": 3
+        },
+        {
+          "rank": 3,
+          "umaban": 10,
+          "horse_name": "ボクマダネムイヨ",
+          "predicted_score": 0.0331695895807757,
+          "odds": 7.2,
+          "popularity": 2
+        },
+        {
+          "rank": 4,
+          "umaban": 9,
+          "horse_name": "ペンナヴェローチェ",
+          "predicted_score": 0.027995825901789107,
+          "odds": 7.5,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 6,
+          "horse_name": "レヴァンテシチー",
+          "predicted_score": -0.11814103105665058,
+          "odds": 11.9,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 1,
+          "horse_name": "スピードリッチ",
+          "predicted_score": -0.18381033165647176,
+          "odds": 15.9,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 7,
+          "horse_name": "サンライズオスカー",
+          "predicted_score": -0.2404994082942143,
+          "odds": 17.0,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 8,
+          "horse_name": "ニヒトツーゼーア",
+          "predicted_score": -0.33005973215171663,
+          "odds": 21.5,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 2,
+          "horse_name": "ハギノコラソン",
+          "predicted_score": -0.5057391588714101,
+          "odds": 38.9,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 12,
+          "horse_name": "ポルポラジール",
+          "predicted_score": -0.6186307043281037,
+          "odds": 66.1,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 3,
+          "horse_name": "インジケーター",
+          "predicted_score": -0.6984247876214441,
+          "odds": 101.6,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 11,
+          "horse_name": "アークドール",
+          "predicted_score": -0.8194195345105473,
+          "odds": 161.1,
+          "popularity": 12
+        }
+      ]
+    },
+    {
+      "race_id": "202609050411",
+      "race_name": "阪神ＪＦ(G1)",
+      "venue": "阪神",
+      "race_num": 11,
+      "post_time": "15:40",
+      "race_class": "オープン",
+      "course_type": "芝",
+      "distance_m": 1600,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 1,
+          "horse_name": "ジーティーマイカ",
+          "predicted_score": 0.34718356310772364,
+          "odds": 2.6,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 9,
+          "horse_name": "プルヴィナル",
+          "predicted_score": 0.20688668232785332,
+          "odds": 3.6,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 7,
+          "horse_name": "ルークウォーム",
+          "predicted_score": 0.010162942068231292,
+          "odds": 7.4,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 3,
+          "horse_name": "ローズサルーテ",
+          "predicted_score": -0.14352442441139746,
+          "odds": 12.2,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 17,
+          "horse_name": "シティオブドリーム",
+          "predicted_score": -0.1812791644087251,
+          "odds": 15.7,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 12,
+          "horse_name": "リサナウト",
+          "predicted_score": -0.2404994082942143,
+          "odds": 16.9,
+          "popularity": 7
+        },
+        {
+          "rank": 7,
+          "umaban": 5,
+          "horse_name": "シルバーウィル",
+          "predicted_score": -0.2404994082942143,
+          "odds": 16.8,
+          "popularity": 6
+        },
+        {
+          "rank": 8,
+          "umaban": 13,
+          "horse_name": "フェリチタ",
+          "predicted_score": -0.24279432672799317,
+          "odds": 17.3,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 15,
+          "horse_name": "ラムラベイ",
+          "predicted_score": -0.533550535697992,
+          "odds": 42.9,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 16,
+          "horse_name": "ビップヴィーナス",
+          "predicted_score": -0.5944862601427693,
+          "odds": 50.1,
+          "popularity": 11
+        },
+        {
+          "rank": 11,
+          "umaban": 6,
+          "horse_name": "レイクイーン",
+          "predicted_score": -0.5944862601427693,
+          "odds": 46.7,
+          "popularity": 10
+        },
+        {
+          "rank": 12,
+          "umaban": 8,
+          "horse_name": "イモージェン",
+          "predicted_score": -0.6186307043281037,
+          "odds": 67.1,
+          "popularity": 13
+        },
+        {
+          "rank": 13,
+          "umaban": 18,
+          "horse_name": "ワンダフルワールド",
+          "predicted_score": -0.6186307043281037,
+          "odds": 56.9,
+          "popularity": 12
+        },
+        {
+          "rank": 14,
+          "umaban": 2,
+          "horse_name": "ラプチュラス",
+          "predicted_score": -0.6984247876214441,
+          "odds": 91.7,
+          "popularity": 15
+        },
+        {
+          "rank": 15,
+          "umaban": 4,
+          "horse_name": "タンタフェリチア",
+          "predicted_score": -0.6984247876214441,
+          "odds": 91.9,
+          "popularity": 16
+        },
+        {
+          "rank": 16,
+          "umaban": 14,
+          "horse_name": "コスモハナミズキ",
+          "predicted_score": -0.7002704513893521,
+          "odds": 82.9,
+          "popularity": 14
+        },
+        {
+          "rank": 17,
+          "umaban": 11,
+          "horse_name": "サルーミアモール",
+          "predicted_score": -0.7873781845614596,
+          "odds": 122.0,
+          "popularity": 17
+        },
+        {
+          "rank": 18,
+          "umaban": 10,
+          "horse_name": "タプティ",
+          "predicted_score": -0.8363682759516758,
+          "odds": 198.8,
+          "popularity": 18
+        }
+      ]
+    },
+    {
+      "race_id": "202609050412",
+      "race_name": "甲東特別(2勝クラス)",
+      "venue": "阪神",
+      "race_num": 12,
+      "post_time": "16:25",
       "race_class": null,
       "course_type": "芝",
       "distance_m": 1600,
@@ -2438,448 +4311,83 @@
       "predictions": [
         {
           "rank": 1,
-          "umaban": 3,
-          "horse_name": "マーゴットプレ",
-          "predicted_score": 0.3791113354361284,
-          "odds": 2.4,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 4,
-          "horse_name": "ビンチャリ",
-          "predicted_score": 0.2297682098446794,
-          "odds": 4.8,
+          "umaban": 6,
+          "horse_name": "アイガーリー",
+          "predicted_score": 0.28779016321142215,
+          "odds": 3.3,
           "popularity": 2
         },
         {
+          "rank": 2,
+          "umaban": 3,
+          "horse_name": "ダークマルス",
+          "predicted_score": 0.22486419131405652,
+          "odds": 3.3,
+          "popularity": 1
+        },
+        {
           "rank": 3,
-          "umaban": 1,
-          "horse_name": "ティアラード",
-          "predicted_score": 0.135981260137135,
-          "odds": 5.2,
+          "umaban": 5,
+          "horse_name": "コルテオソレイユ",
+          "predicted_score": 0.13931895647876053,
+          "odds": 4.5,
           "popularity": 3
         },
         {
           "rank": 4,
-          "umaban": 2,
-          "horse_name": "タプティ",
-          "predicted_score": 0.039949953070867204,
-          "odds": 6.7,
-          "popularity": 5
-        },
-        {
-          "rank": 5,
-          "umaban": 8,
-          "horse_name": "セーニョレガーレ",
-          "predicted_score": 0.03945972449423753,
-          "odds": 6.2,
-          "popularity": 4
-        },
-        {
-          "rank": 6,
-          "umaban": 5,
-          "horse_name": "チカバリエンテ",
-          "predicted_score": -0.19406139630307642,
-          "odds": 14.8,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 6,
-          "horse_name": "モンサンラパージュ",
-          "predicted_score": -0.36623200033462516,
-          "odds": 26.2,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
           "umaban": 7,
-          "horse_name": "メイプルルビー",
-          "predicted_score": -0.430177272923722,
-          "odds": 34.7,
-          "popularity": 8
-        }
-      ]
-    },
-    {
-      "race_id": "202608050810",
-      "race_name": "花園Ｓ(3勝クラス)",
-      "venue": "京都",
-      "race_num": 10,
-      "post_time": "14:40",
-      "race_class": null,
-      "course_type": "ダート",
-      "distance_m": 1800,
-      "direction": "右",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 6,
-          "horse_name": "タガノエルー",
-          "predicted_score": 0.28258531667231557,
-          "odds": 3.2,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 7,
-          "horse_name": "ゴッドエスパーダ",
-          "predicted_score": 0.23631823162195972,
-          "odds": 4.9,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 10,
-          "horse_name": "ロードヴォイジャー",
-          "predicted_score": 0.06848509884967194,
-          "odds": 5.9,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 11,
-          "horse_name": "ハギノコラソン",
-          "predicted_score": -0.002450440007145285,
-          "odds": 8.8,
+          "horse_name": "レッドフェルメール",
+          "predicted_score": 0.1333582741419024,
+          "odds": 4.7,
           "popularity": 4
         },
         {
           "rank": 5,
-          "umaban": 3,
-          "horse_name": "キングブルー",
-          "predicted_score": -0.14594374640223942,
-          "odds": 12.5,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 2,
-          "horse_name": "ハリウッドブルース",
-          "predicted_score": -0.15732481802071102,
-          "odds": 13.4,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 5,
-          "horse_name": "アークドール",
-          "predicted_score": -0.23908874975355104,
-          "odds": 17.7,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 12,
-          "horse_name": "メイショウソウタ",
-          "predicted_score": -0.23969217150451483,
-          "odds": 17.9,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 4,
-          "horse_name": "マンオブザマッチ",
-          "predicted_score": -0.287714054997686,
-          "odds": 20.2,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
           "umaban": 9,
-          "horse_name": "ゲキザル",
-          "predicted_score": -0.32121040126560263,
-          "odds": 21.4,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 8,
-          "horse_name": "スマートケープ",
-          "predicted_score": -0.3732125699058053,
-          "odds": 24.9,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 13,
-          "horse_name": "メイショウオーロラ",
-          "predicted_score": -0.44983343216973565,
-          "odds": 35.0,
-          "popularity": 13
-        },
-        {
-          "rank": 13,
-          "umaban": 1,
-          "horse_name": "ゴールドダイアー",
-          "predicted_score": -0.453910480603325,
-          "odds": 35.0,
-          "popularity": 12
-        }
-      ]
-    },
-    {
-      "race_id": "202608050811",
-      "race_name": "オータムリーフＳ(OP)",
-      "venue": "京都",
-      "race_num": 11,
-      "post_time": "15:15",
-      "race_class": "オープン",
-      "course_type": "ダート",
-      "distance_m": 1400,
-      "direction": "右",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 11,
-          "horse_name": "ニシキギミッチー",
-          "predicted_score": 0.225557569563232,
-          "odds": 4.8,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 10,
-          "horse_name": "ルークススペイ",
-          "predicted_score": 0.20216067712029473,
-          "odds": 5.1,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 3,
-          "horse_name": "ノーブルロジャー",
-          "predicted_score": 0.15530046819418886,
-          "odds": 5.3,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 7,
-          "horse_name": "アスクアイルビゼア",
-          "predicted_score": 0.025663291193224413,
-          "odds": 7.6,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 4,
-          "horse_name": "ハワイアンタイム",
-          "predicted_score": 0.007774986040054626,
-          "odds": 7.9,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 6,
-          "horse_name": "スリールミニョン",
-          "predicted_score": 0.0017333841719666,
-          "odds": 8.8,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 1,
-          "horse_name": "エコロアゼル",
-          "predicted_score": -0.11716830631116253,
-          "odds": 11.9,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 9,
-          "horse_name": "シゲルショウグン",
-          "predicted_score": -0.16444786396330197,
-          "odds": 14.4,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 2,
-          "horse_name": "ヒルノドゴール",
-          "predicted_score": -0.2605256420530583,
-          "odds": 18.2,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 5,
-          "horse_name": "メイクアリープ",
-          "predicted_score": -0.38387016514417516,
-          "odds": 28.6,
-          "popularity": 10
-        },
-        {
-          "rank": 11,
-          "umaban": 12,
-          "horse_name": "スリーピース",
-          "predicted_score": -0.43111418694169806,
-          "odds": 31.5,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 8,
-          "horse_name": "レアンダー",
-          "predicted_score": -0.5944862601427693,
-          "odds": 49.2,
-          "popularity": 12
-        }
-      ]
-    },
-    {
-      "race_id": "202608050812",
-      "race_name": "京阪杯(G3)",
-      "venue": "京都",
-      "race_num": 12,
-      "post_time": "16:15",
-      "race_class": "オープン",
-      "course_type": "芝",
-      "distance_m": 1200,
-      "direction": "右",
-      "track_condition": null,
-      "weather": null,
-      "predictions": [
-        {
-          "rank": 1,
-          "umaban": 7,
-          "horse_name": "リリージョワ",
-          "predicted_score": 0.2525411798393575,
-          "odds": 3.8,
-          "popularity": 1
-        },
-        {
-          "rank": 2,
-          "umaban": 5,
-          "horse_name": "レイピア",
-          "predicted_score": 0.04180447750153083,
-          "odds": 6.0,
-          "popularity": 2
-        },
-        {
-          "rank": 3,
-          "umaban": 18,
-          "horse_name": "エーティーマクフィ",
-          "predicted_score": 0.007858677339166164,
-          "odds": 8.3,
-          "popularity": 3
-        },
-        {
-          "rank": 4,
-          "umaban": 6,
-          "horse_name": "インブロリオ",
-          "predicted_score": -0.04117870987780797,
-          "odds": 9.9,
-          "popularity": 4
-        },
-        {
-          "rank": 5,
-          "umaban": 3,
-          "horse_name": "ヤブサメ",
-          "predicted_score": -0.11440173028660822,
-          "odds": 12.5,
-          "popularity": 5
-        },
-        {
-          "rank": 6,
-          "umaban": 12,
-          "horse_name": "デアヴェローチェ",
-          "predicted_score": -0.14013006662120114,
-          "odds": 12.8,
-          "popularity": 6
-        },
-        {
-          "rank": 7,
-          "umaban": 11,
-          "horse_name": "インビンシブルパパ",
-          "predicted_score": -0.15732481802071102,
-          "odds": 13.7,
-          "popularity": 7
-        },
-        {
-          "rank": 8,
-          "umaban": 1,
-          "horse_name": "ジェニファー",
-          "predicted_score": -0.18381033165647176,
-          "odds": 15.6,
-          "popularity": 8
-        },
-        {
-          "rank": 9,
-          "umaban": 14,
-          "horse_name": "クラスペディア",
-          "predicted_score": -0.2605256420530583,
-          "odds": 18.7,
-          "popularity": 9
-        },
-        {
-          "rank": 10,
-          "umaban": 17,
-          "horse_name": "ナムラクララ",
+          "horse_name": "オックスアイ",
           "predicted_score": -0.2697033952529289,
-          "odds": 18.7,
+          "odds": 18.9,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 10,
+          "horse_name": "タナブイハチターボ",
+          "predicted_score": -0.28576497484924823,
+          "odds": 20.3,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 4,
+          "horse_name": "クイックバイオ",
+          "predicted_score": -0.3750813312207391,
+          "odds": 23.0,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 2,
+          "horse_name": "モアニ",
+          "predicted_score": -0.3750813312207391,
+          "odds": 24.8,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 8,
+          "horse_name": "アンヘリータス",
+          "predicted_score": -0.6984247876214441,
+          "odds": 100.3,
           "popularity": 10
         },
         {
-          "rank": 11,
-          "umaban": 15,
-          "horse_name": "フォーゲル",
-          "predicted_score": -0.3239558433157763,
-          "odds": 21.1,
-          "popularity": 11
-        },
-        {
-          "rank": 12,
-          "umaban": 13,
-          "horse_name": "ヨシノイースター",
-          "predicted_score": -0.36897744238479885,
-          "odds": 27.0,
-          "popularity": 13
-        },
-        {
-          "rank": 13,
-          "umaban": 10,
-          "horse_name": "ルシード",
-          "predicted_score": -0.3750813312207391,
-          "odds": 28.5,
-          "popularity": 14
-        },
-        {
-          "rank": 14,
-          "umaban": 2,
-          "horse_name": "モズナナスター",
-          "predicted_score": -0.37801014722553183,
-          "odds": 26.7,
-          "popularity": 12
-        },
-        {
-          "rank": 15,
-          "umaban": 8,
-          "horse_name": "ゾンニッヒ",
-          "predicted_score": -0.6186307043281037,
-          "odds": 66.3,
-          "popularity": 16
-        },
-        {
-          "rank": 16,
-          "umaban": 9,
-          "horse_name": "メイショウソラフネ",
-          "predicted_score": -0.6186307043281037,
-          "odds": 60.7,
-          "popularity": 15
-        },
-        {
-          "rank": 17,
-          "umaban": 4,
-          "horse_name": "オタルエバー",
-          "predicted_score": -0.6984247876214441,
-          "odds": 75.2,
-          "popularity": 17
+          "rank": 10,
+          "umaban": 1,
+          "horse_name": "メイショウミリオレ",
+          "predicted_score": -0.7002704513893521,
+          "odds": 98.5,
+          "popularity": 9
         }
       ]
     }
