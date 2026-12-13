@@ -4,8 +4,8 @@ name: Weekly Prediction
 # 手動実行時は target_date を指定すれば任意の日付で試せる
 on:
   schedule:
-    - cron: "0 12 * * 5"
-    - cron: "0 12 * * 6"
+    - cron: "17 12 * * 5"
+    - cron: "17 12 * * 6"
   workflow_dispatch:
     inputs:
       target_date:
@@ -45,7 +45,7 @@ jobs:
           if [ -n "${{ github.event.inputs.target_date }}" ]; then
             echo "date=${{ github.event.inputs.target_date }}" >> "$GITHUB_OUTPUT"
           else
-            echo "date=$(date -d '+1 day' +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+            echo "date=$(TZ=Asia/Tokyo date -d '+1 day' +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
           fi
           echo "対象日: $(cat "$GITHUB_OUTPUT")"
 
