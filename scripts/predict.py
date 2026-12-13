@@ -168,6 +168,11 @@ def main() -> None:
     history_df = load_history()
     pred_df = build_prediction_rows(upcoming, history_df)
 
+    if pred_df.empty:
+        print("::warning::予測対象の馬が0頭でした(開催なし・出馬表の未公開・オッズ未取得などの可能性)。"
+              "predictions.json は更新しません。")
+        return
+
     for col in features.CATEGORY_COLS:
         pred_df[col] = pred_df[col].astype("category")
 
