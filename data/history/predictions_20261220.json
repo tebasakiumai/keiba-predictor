@@ -1,0 +1,165 @@
+{
+  "kaisai_date": "20261220",
+  "generated_at": "2026-12-18T17:44:26",
+  "races": [
+    {
+      "race_id": "202609050611",
+      "race_name": "朝日杯FS(G1)",
+      "venue": "阪神",
+      "race_num": 11,
+      "post_time": "15:40",
+      "race_class": "オープン",
+      "course_type": "芝",
+      "distance_m": 1600,
+      "direction": "右",
+      "track_condition": null,
+      "weather": null,
+      "predictions": [
+        {
+          "rank": 1,
+          "umaban": 11,
+          "horse_name": "ブラッドバローズ",
+          "predicted_score": 0.18228724959309092,
+          "odds": 4.4,
+          "popularity": 1
+        },
+        {
+          "rank": 2,
+          "umaban": 4,
+          "horse_name": "サトノハクマイ",
+          "predicted_score": 0.16988277938908078,
+          "odds": 5.3,
+          "popularity": 2
+        },
+        {
+          "rank": 3,
+          "umaban": 2,
+          "horse_name": "ブルージェイ",
+          "predicted_score": 0.11498167856631628,
+          "odds": 5.7,
+          "popularity": 3
+        },
+        {
+          "rank": 4,
+          "umaban": 13,
+          "horse_name": "シェフザーデ",
+          "predicted_score": 0.004062269485235774,
+          "odds": 7.5,
+          "popularity": 4
+        },
+        {
+          "rank": 5,
+          "umaban": 10,
+          "horse_name": "トウシンマジック",
+          "predicted_score": -0.0402729399325322,
+          "odds": 8.4,
+          "popularity": 5
+        },
+        {
+          "rank": 6,
+          "umaban": 17,
+          "horse_name": "レッチュベルク",
+          "predicted_score": -0.0820499851813194,
+          "odds": 10.4,
+          "popularity": 6
+        },
+        {
+          "rank": 7,
+          "umaban": 14,
+          "horse_name": "ボーデコール",
+          "predicted_score": -0.14296995119858522,
+          "odds": 11.8,
+          "popularity": 7
+        },
+        {
+          "rank": 8,
+          "umaban": 8,
+          "horse_name": "イッペイ",
+          "predicted_score": -0.19153022905532976,
+          "odds": 15.4,
+          "popularity": 8
+        },
+        {
+          "rank": 9,
+          "umaban": 12,
+          "horse_name": "ラスゲアード",
+          "predicted_score": -0.2263288958031539,
+          "odds": 16.2,
+          "popularity": 9
+        },
+        {
+          "rank": 10,
+          "umaban": 9,
+          "horse_name": "カレンハウ",
+          "predicted_score": -0.47428253758757466,
+          "odds": 36.2,
+          "popularity": 10
+        },
+        {
+          "rank": 11,
+          "umaban": 5,
+          "horse_name": "ブレイクソロ",
+          "predicted_score": -0.6186307043281037,
+          "odds": 55.6,
+          "popularity": 11
+        },
+        {
+          "rank": 12,
+          "umaban": 18,
+          "horse_name": "ディープリメンバー",
+          "predicted_score": -0.6186307043281037,
+          "odds": 60.9,
+          "popularity": 12
+        },
+        {
+          "rank": 13,
+          "umaban": 1,
+          "horse_name": "ニシノフランケン",
+          "predicted_score": -0.6984247876214441,
+          "odds": 102.2,
+          "popularity": 13
+        },
+        {
+          "rank": 14,
+          "umaban": 7,
+          "horse_name": "ティフォシ",
+          "predicted_score": -0.7002704513893521,
+          "odds": 106.1,
+          "popularity": 14
+        },
+        {
+          "rank": 15,
+          "umaban": 3,
+          "horse_name": "レゾルーティオ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 139.4,
+          "popularity": 15
+        },
+        {
+          "rank": 16,
+          "umaban": 6,
+          "horse_name": "ロンドンガーズ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 152.8,
+          "popularity": 16
+        },
+        {
+          "rank": 17,
+          "umaban": 15,
+          "horse_name": "ホウキフジ",
+          "predicted_score": -0.8194195345105473,
+          "odds": 170.3,
+          "popularity": 17
+        },
+        {
+          "rank": 18,
+          "umaban": 16,
+          "horse_name": "レッドレヴェリー",
+          "predicted_score": -0.8363682759516758,
+          "odds": 182.9,
+          "popularity": 18
+        }
+      ]
+    }
+  ]
+}
