@@ -13,6 +13,7 @@ JSONファイルとして出力するスクリプト。
 
 使い方:
     python scrape_upcoming.py --date 2026-09-19
+    python scrape_upcoming.py --date auto     # 直近の開催日を自動で選ぶ
 """
 
 import argparse
@@ -21,7 +22,7 @@ import random
 import re
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -111,6 +112,37 @@ def get_race_ids(kaisai_date: str) -> list[str]:
         seen.add(rid)
         result.append(rid)
     return result
+
+
+JST = timezone(timedelta(hours=9))
+AUTO_MORNING_HOUR = 9   # JSTでこの時刻より前なら「今日」も候補に入れる
+AUTO_LOOKAHEAD_DAYS = 4  # 何日先まで開催日を探すか
+
+
+def resolve_auto_date() -> tuple[str, list[str]]:
+    """直近の開催日(YYYYMMDD)とそのレースID一覧を返す。
+
+    定期実行はGitHub側の都合で数時間〜半日遅れることがあるため、
+    「実行日+1日」ではなく、JRAのレースがある最初の日を探す。
+      - JSTで朝9時より前に動いたときは、今日(遅れて日付をまたいだ場合)も候補にする
+      - それ以外は明日から探す
+    開催日が見つからなければ、最初の候補日と空のリストを返す(後続のpredict.pyが
+    0頭として警告つきでスキップする)。
+    """
+    now = datetime.now(JST)
+    start = 0 if now.hour < AUTO_MORNING_HOUR else 1
+    candidates = [
+        (now + timedelta(days=d)).strftime("%Y%m%d")
+        for d in range(start, start + AUTO_LOOKAHEAD_DAYS)
+    ]
+    for d in candidates:
+        print(f"[info] 開催日を探しています: {d}")
+        race_ids = get_race_ids(d)
+        if race_ids:
+            print(f"[info] 開催日を {d} に決定しました")
+            return d, race_ids
+    print("[warn] 直近に開催日が見つかりませんでした")
+    return candidates[0], []
 
 
 def _parse_race_info(info_text: str, race_id: str) -> dict:
@@ -256,8 +288,11 @@ def get_shutuba(race_id: str):
 def main(kaisai_date: str) -> None:
     races = []
     try:
-        print(f"[info] {kaisai_date} のレースID一覧を取得中...")
-        race_ids = get_race_ids(kaisai_date)
+        if kaisai_date == "auto":
+            kaisai_date, race_ids = resolve_auto_date()
+        else:
+            print(f"[info] {kaisai_date} のレースID一覧を取得中...")
+            race_ids = get_race_ids(kaisai_date)
         print(f"[info] {len(race_ids)}レース見つかりました")
 
         for race_id in race_ids:
@@ -289,6 +324,6 @@ def main(kaisai_date: str) -> None:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="開催予定レースの出馬表を取得")
-    parser.add_argument("--date", required=True, help="開催日 YYYY-MM-DD")
+    parser.add_argument("--date", required=True, help="開催日 YYYY-MM-DD、または auto")
     args = parser.parse_args()
     main(args.date.replace("-", ""))
